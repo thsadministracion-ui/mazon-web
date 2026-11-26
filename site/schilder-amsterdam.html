@@ -46,7 +46,8 @@
     #visit-days button[aria-pressed="true"], #visit-slots button[aria-pressed="true"],
     #jobs button[aria-pressed="true"] { background:#e7e5e0; color:#0b0d10; border-color:#e7e5e0; }
     .swatches { display:flex; gap:10px; overflow-x:auto; padding:4px 2px 8px; scrollbar-width:none; } .swatches::-webkit-scrollbar { display:none; }
-    @media (max-width:639px) { #public-view { padding-bottom:76px; } }
+    @media (max-width:639px) { #public-view { padding-bottom:76px; } body.has-badge #public-view { padding-bottom:140px; } body.has-badge #mobile-bar { padding-bottom:72px !important; } }
+    .uppercase::placeholder { text-transform:none; }
     @media (prefers-reduced-motion: reduce) { * { transition:none!important; scroll-behavior:auto!important; } }
     @media print { body * { visibility:hidden; } #invoice-printable, #invoice-printable * { visibility:visible; } #invoice-printable { position:absolute; left:0; top:0; width:100%; background:white!important; color:black!important; padding:20px; } }
   </style>
@@ -150,9 +151,9 @@
 
         <div>
           <form id="lead-form" novalidate>
-            <div id="mode-seg" class="seg grid grid-cols-2 rounded-full border border-[#2c323c] overflow-hidden text-sm font-semibold text-slate-300 mb-8" role="group" aria-label="Soort aanvraag">
-              <button type="button" data-mode="photos" aria-pressed="true" class="py-3 rounded-full cursor-pointer flex items-center justify-center gap-2"><i data-lucide="camera" class="w-4 h-4"></i><span data-en="Send photos">Foto's sturen</span></button>
-              <button type="button" data-mode="visit" aria-pressed="false" class="py-3 rounded-full cursor-pointer flex items-center justify-center gap-2"><i data-lucide="calendar" class="w-4 h-4"></i><span data-en="On-site visit">Afspraak op locatie</span></button>
+            <div id="mode-seg" class="seg grid grid-cols-2 rounded-full border border-[#2c323c] overflow-hidden text-[13px] sm:text-sm font-semibold text-slate-300 mb-8" role="group" aria-label="Soort aanvraag">
+              <button type="button" data-mode="photos" aria-pressed="true" class="py-3 px-2 rounded-full cursor-pointer flex items-center justify-center gap-1.5"><i data-lucide="camera" class="w-4 h-4 hidden sm:block"></i><span data-en="Send photos">Foto's sturen</span></button>
+              <button type="button" data-mode="visit" aria-pressed="false" class="py-3 px-2 rounded-full cursor-pointer flex items-center justify-center gap-1.5"><i data-lucide="calendar" class="w-4 h-4 hidden sm:block"></i><span data-en="On-site visit">Afspraak op locatie</span></button>
             </div>
             <div id="mode-photos">
             <label id="drop" for="f-files" class="block rounded-3xl border border-dashed border-[#353b46] hover:border-slate-500 transition p-8 sm:p-10 text-center cursor-pointer">
@@ -166,6 +167,7 @@
 
             <div class="mt-10">
               <div class="flex justify-between items-baseline"><span class="text-white font-semibold" data-en="Rooms &amp; measurements">Ruimtes &amp; maten</span><span class="text-xs text-slate-500" data-en="optional">optioneel</span></div>
+              <p class="text-xs text-slate-500 mt-1" data-en="Length × width × height in metres">Lengte × breedte × hoogte in meters</p>
               <div id="rooms" class="mt-2"></div>
               <button type="button" id="add-room" class="link text-sm mt-4 cursor-pointer" data-en="+ Add room">+ Ruimte toevoegen</button>
               <p id="rooms-total" class="text-sm text-slate-400 mt-2"></p>
@@ -431,6 +433,8 @@ document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('lead-form').addEventListener('submit', handleLeadSubmit);
   document.querySelectorAll('#f-pref button').forEach(b => b.addEventListener('click', () => { contactPref = b.dataset.v; document.querySelectorAll('#f-pref button').forEach(x => x.setAttribute('aria-pressed', x === b)); }));
   try { initUpload(); } catch (e) { console.error(e); }
+  const badgeCheck = () => { if (document.getElementById('nl-badge-frame') || document.querySelector('iframe[src*="netlify"]')) document.body.classList.add('has-badge'); };
+  [500, 1500, 4000].forEach(t => setTimeout(badgeCheck, t));
   let l = 'nl'; try { l = localStorage.getItem('mazon-lang') || 'nl'; } catch (e) { }
   setLang(l);
   if (typeof renderJobs === 'function') renderJobs();
@@ -527,9 +531,9 @@ function renderFiles(extra) {
 }
 function roomRow(r, i) {
   const inp = (k, ph) => `<input data-r="${i}" data-k="${k}" type="number" inputmode="decimal" step="0.1" min="0" value="${r[k] || ''}" placeholder="${ph}" class="field text-center" aria-label="${ph}" />`;
-  return `<div class="grid grid-cols-[1.6fr_1fr_1fr_1fr_auto] gap-3 items-end">
+  return `<div class="grid grid-cols-[1.4fr_1fr_1fr_1fr_auto] gap-2 sm:gap-3 items-end">
     <input data-r="${i}" data-k="name" value="${esc(r.name || '')}" placeholder="${L('Ruimte', 'Room')}" class="field" aria-label="${L('Ruimte', 'Room')}" />
-    ${inp('l', L('Lengte m', 'Length m'))}${inp('b', L('Breedte m', 'Width m'))}${inp('h', L('Hoogte m', 'Height m'))}
+    ${inp('l', L('L (m)', 'L (m)'))}${inp('b', L('B (m)', 'W (m)'))}${inp('h', L('H (m)', 'H (m)'))}
     <button type="button" data-rr="${i}" class="w-10 h-11 text-slate-500 hover:text-white text-xl cursor-pointer" aria-label="${L('Verwijderen', 'Remove')}">×</button>
   </div>`;
 }
