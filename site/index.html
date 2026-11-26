@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="nl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Schilder Amsterdam & Rotterdam | Vaste prijs, binnen een week klaar | Mazon & Co</title>
+  <meta name="description" content="Schilder in Amsterdam en Rotterdam. Vaste prijs, afplakken inbegrepen, binnen een week klaar. Stuur foto's voor een exacte prijs of plan een gratis afspraak." />
+  <meta name="theme-color" content="#0b0d10" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HousePainter", "name": "Mazon & Co Netherlands", "description": "Schilderwerk, kalkverf en kleine reparaties in Amsterdam en Rotterdam. Vaste prijs, binnen een week klaar.", "telephone": "+31684182792", "email": "thsadministracion@gmail.com", "priceRange": "€€", "areaServed": [{"@type": "City", "name": "Amsterdam"}, {"@type": "City", "name": "Rotterdam"}], "knowsLanguage": ["nl", "en", "es"], "openingHours": "Mo-Fr 08:00-18:00", "contactPoint": [{"@type": "ContactPoint", "telephone": "+31684182792", "contactType": "customer service", "availableLanguage": ["Dutch"]}, {"@type": "ContactPoint", "telephone": "+31687843191", "contactType": "customer service", "availableLanguage": ["English", "Spanish"]}]}</script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <script>tailwind.config={theme:{extend:{fontFamily:{sans:['Inter','sans-serif'],display:['Fraunces','Georgia','serif']},colors:{brand:{dark:'#0b0d10',card:'#13161b',border:'#232832',orange:'#f97316',orangeHover:'#ea580c'}}}}}</script>
+  <style>
+    /*
+      VOICE  : rustig en zeker, zoals een goed geschilderde muur — weinig woorden, veel ruimte
+      IDEA   : een kleurstaal: één vlak, één kleur, één keuze
+      PICTURE: de foto van de klant zelf, groot; daarboven alleen een dunne skyline
+      COLOUR : nachtzwart, gebroken wit voor tekst, oranje uitsluitend op de hoofdknop
+      TYPE   : Fraunces 500 voor titels, Inter voor de rest
+    */
+    :root { color-scheme: dark; }
+    * { box-sizing:border-box; min-width:0; }
+    body { background:#0b0d10; color:#e7e5e0; font-family:'Inter',system-ui,sans-serif; margin:0; overflow-x:clip; }
+    html { scroll-padding-top:80px; }
+    h1, h2 { text-wrap:balance; letter-spacing:-0.01em; }
+    .num { font-variant-numeric:tabular-nums; white-space:nowrap; }
+    input, select, textarea { font-size:16px !important; }
+    :focus-visible { outline:2px solid #f97316; outline-offset:3px; }
+    .field { width:100%; background:transparent; border:0; border-bottom:1px solid #2c323c; padding:14px 2px; color:#fff; border-radius:0; }
+    .field:focus { outline:none; border-bottom-color:#f97316; }
+    .field::placeholder { color:#6b7280; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:52px; padding:0 26px; border-radius:999px; font-weight:600; transition:background .15s, color .15s; cursor:pointer; }
+    .btn-main { background:#f97316; color:#fff; } .btn-main:hover { background:#ea580c; }
+    .btn-ghost { border:1px solid #2c323c; color:#e7e5e0; } .btn-ghost:hover { border-color:#6b7280; }
+    .link { color:#e7e5e0; text-decoration:underline; text-underline-offset:5px; text-decoration-color:#4b5563; } .link:hover { text-decoration-color:#f97316; }
+    .seg button[aria-pressed="true"] { background:#e7e5e0; color:#0b0d10; }
+    .swatch { width:40px; height:40px; flex:none; border-radius:999px; border:2px solid transparent; outline:1px solid rgba(255,255,255,.12); cursor:pointer; position:relative; }
+    .swatch[aria-pressed="true"] { border-color:#0b0d10; outline:2px solid #e7e5e0; }
+    input[type=color].swatch { padding:0; background:conic-gradient(#f43f5e,#f59e0b,#84cc16,#06b6d4,#6366f1,#d946ef,#f43f5e); }
+    input[type=color].swatch::-webkit-color-swatch-wrapper { opacity:0; } input[type=color].swatch::-moz-color-swatch { opacity:0; }
+    .chip { background:rgba(11,13,16,.72); backdrop-filter:blur(8px); }
+    details > summary { list-style:none; cursor:pointer; } details > summary::-webkit-details-marker { display:none; }
+    details[open] .chev { transform:rotate(45deg); }
+    #visit-days button[aria-pressed="true"], #visit-slots button[aria-pressed="true"],
+    #jobs button[aria-pressed="true"] { background:#e7e5e0; color:#0b0d10; border-color:#e7e5e0; }
+    .swatches { display:flex; gap:10px; overflow-x:auto; padding:4px 2px 8px; scrollbar-width:none; } .swatches::-webkit-scrollbar { display:none; }
+    @media (max-width:639px) { #public-view { padding-bottom:76px; } }
+    @media (prefers-reduced-motion: reduce) { * { transition:none!important; scroll-behavior:auto!important; } }
+    @media print { body * { visibility:hidden; } #invoice-printable, #invoice-printable * { visibility:visible; } #invoice-printable { position:absolute; left:0; top:0; width:100%; background:white!important; color:black!important; padding:20px; } }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-orange selection:text-white">
+
+  <header class="sticky top-0 z-40 bg-[#0b0d10]/85 backdrop-blur-md">
+    <div class="max-w-5xl mx-auto px-5 h-[68px] flex items-center justify-between gap-4">
+      <a href="#" onclick="switchView('public')" class="font-extrabold tracking-tight text-white text-lg">MAZON <span class="text-brand-orange">&amp;</span> CO</a>
+      <div class="flex items-center gap-0.5 text-xs sm:text-sm" aria-label="Kies uw stad">
+          <a href="schilder-amsterdam.html" class="px-2.5 sm:px-3 py-1.5 rounded-full text-slate-300 hover:text-white hover:bg-white/5">Amsterdam</a>
+          <a href="schilder-rotterdam.html" class="px-2.5 sm:px-3 py-1.5 rounded-full text-slate-300 hover:text-white hover:bg-white/5">Rotterdam</a>
+        </div>
+      <nav id="public-nav" class="hidden lg:flex items-center gap-8 text-sm text-slate-400">
+        <a href="#offerte" class="hover:text-white" data-en="Send photos">Foto's sturen</a>
+        <a href="#afspraak" onclick="goVisit(event)" class="hover:text-white" data-en="Appointment">Afspraak</a>
+        <a href="#prijzen" class="hover:text-white" data-en="Prices">Prijzen</a>
+        <a href="#faq" class="hover:text-white">FAQ</a>
+      </nav>
+      <div class="flex items-center gap-4 text-sm">
+        <div class="seg hidden sm:flex rounded-full overflow-hidden text-xs font-semibold text-slate-400" role="group" aria-label="Taal / Language">
+          <button type="button" id="lang-nl" aria-pressed="true" onclick="setLang('nl')" class="px-2.5 py-1 rounded-full cursor-pointer">NL</button>
+          <button type="button" id="lang-en" aria-pressed="false" onclick="setLang('en')" class="px-2.5 py-1 rounded-full cursor-pointer">EN</button>
+        </div>
+        <button id="back-to-site-btn" onclick="switchView('public')" class="hidden text-slate-300 hover:text-white">← Website</button>
+        <a href="#offerte" id="header-cta-btn" class="hidden sm:inline-flex text-white font-semibold hover:text-brand-orange" data-en="Quote">Offerte</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="public-view">
+
+    <!-- HERO -->
+    <section class="pt-14 sm:pt-24">
+      <div class="max-w-5xl mx-auto px-5">
+        <p class="text-sm text-slate-400" data-en="Painter · Amsterdam &amp; Rotterdam">Schilder · Amsterdam &amp; Rotterdam</p>
+        <h1 class="font-display font-medium text-white text-[2.6rem] sm:text-6xl leading-[1.04] mt-4 max-w-3xl" data-en="Crisp walls. Fixed price. Done within a week.">Strakke muren. Vaste prijs. Binnen een week klaar.</h1>
+        <p class="text-lg text-slate-400 mt-6 max-w-xl">
+          <span data-en="Interior painting, limewash and small repairs.">Binnenschilderwerk, kalkverf en kleine reparaties.</span>
+          <span id="hero-from" class="text-slate-200"></span>
+        </p>
+
+        <form id="quick-form" novalidate class="mt-10 grid sm:grid-cols-[1fr_1fr_auto] gap-x-6 gap-y-2 items-end max-w-3xl">
+          <input id="q-name" class="field" autocomplete="name" placeholder="Uw naam" data-en-ph="Your name" aria-label="Naam" />
+          <input id="q-phone" class="field" type="tel" autocomplete="tel" placeholder="Telefoon" data-en-ph="Phone" aria-label="Telefoon" />
+          <button type="submit" class="btn btn-main mt-4 sm:mt-0"><span data-en="Call me back">Bel mij terug</span><i data-lucide="arrow-right" class="w-4 h-4"></i></button>
+        </form>
+        <div id="q-error" class="hidden text-sm text-red-400 mt-3"></div>
+        <div id="quick-ok" class="hidden mt-10 max-w-xl">
+          <p class="text-white text-lg" data-en="Thank you — we will contact you within 2 working hours.">Bedankt — wij nemen binnen 2 werkuren contact op.</p>
+          <a id="wa-quick-ok" href="#" target="_blank" rel="noopener" class="link text-sm mt-2 inline-block" data-en="Send photos of the room via WhatsApp →">Stuur alvast foto's via WhatsApp →</a>
+        </div>
+        <p class="text-sm text-slate-500 mt-5">
+          <span data-en="Free and without obligation.">Gratis en vrijblijvend.</span>
+          <a href="#offerte" class="link ml-1" data-en="Send photos for an exact price">Stuur foto's voor een exacte prijs</a> <span class="text-slate-600">·</span> <a href="#afspraak" onclick="goVisit(event)" class="link" data-en="or book a free visit">of plan een gratis afspraak</a>
+        </p>
+        <a id="hero-rating" href="#reviews" class="hidden mt-6 text-sm text-slate-400"></a>
+      </div>
+      <svg id="skyline" class="block w-full mt-16 opacity-70" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" style="height:clamp(110px,16vw,190px)" role="img" aria-label="Skyline van Amsterdam en Rotterdam"></svg>
+    </section>
+
+    <!-- DRIE PUNTEN -->
+    <section class="py-16 sm:py-20">
+      <div class="max-w-5xl mx-auto px-5 grid sm:grid-cols-3 gap-10">
+        <div><div class="text-white font-semibold" data-en="Fixed price up front">Vaste prijs vooraf</div><p class="text-sm text-slate-400 mt-2" data-en="Masking, covering and cleaning up included.">Afplakken, afdekken en opruimen inbegrepen.</p></div>
+        <div><div class="text-white font-semibold" data-en="Within a week">Binnen een week</div><p class="text-sm text-slate-400 mt-2" data-en="Usually done within a week, on a fixed date. Dust-free.">Meestal binnen een week klaar, op een vaste datum. Stofvrij.</p></div>
+        <div><div class="text-white font-semibold" data-en="9% VAT">9% btw</div><p class="text-sm text-slate-400 mt-2" data-en="On painting for homes older than 2 years.">Op schilderwerk bij woningen ouder dan 2 jaar.</p></div>
+      </div>
+    </section>
+
+    <!-- OFFERTE: FOTO'S, VIDEO'S & MATEN -->
+    <section id="offerte" class="py-16 sm:py-24">
+      <div class="max-w-5xl mx-auto px-5 grid md:grid-cols-[1fr_1.4fr] gap-12">
+        <div>
+          <h2 class="font-display font-medium text-white text-3xl sm:text-5xl leading-tight"><span data-en="Send photos and measurements.">Stuur foto's en maten.</span> <span class="text-slate-500"><span data-en="Your price within">Uw prijs binnen</span> <span class="quote-hours">24</span> <span data-en="hours.">uur.</span></span></h2>
+          <p class="text-slate-400 mt-5" data-en="The more we see, the more precise the price. A few photos per room and a short video are enough.">Hoe meer we zien, hoe preciezer de prijs. Een paar foto's per ruimte en een korte video zijn genoeg.</p>
+          <p class="text-slate-400 mt-3"><span data-en="Would you rather we come and look?">Liever dat wij komen kijken?</span> <a href="#afspraak" onclick="goVisit(event)" class="link" data-en="Book a free visit">Plan een gratis afspraak</a>.</p>
+          <ul class="mt-6 space-y-3 text-sm text-slate-300">
+            <li class="flex gap-3"><span class="text-brand-orange">—</span><span data-en="Every wall, ceiling and window frame">Elke muur, het plafond en de kozijnen</span></li>
+            <li class="flex gap-3"><span class="text-brand-orange">—</span><span data-en="Close-ups of cracks, damp spots or wood rot">Close-ups van scheuren, vochtplekken of houtrot</span></li>
+            <li class="flex gap-3"><span class="text-brand-orange">—</span><span data-en="Length, width and height per room (roughly is fine)">Lengte, breedte en hoogte per ruimte (ongeveer is prima)</span></li>
+          </ul>
+          <div class="mt-10 space-y-2 text-slate-400">
+            <a href="tel:+31684182792" class="block hover:text-white num">06 84 18 27 92 <span class="text-slate-500">· Nederlands</span></a>
+            <a href="tel:+31687843191" class="block hover:text-white num">06 87 84 31 91 <span class="text-slate-500">· English · Spanish</span></a>
+            <a id="wa-side" href="#" target="_blank" rel="noopener" class="block hover:text-white">WhatsApp</a>
+            <a href="mailto:thsadministracion@gmail.com" class="block hover:text-white">thsadministracion@gmail.com</a>
+          </div>
+          <p class="text-sm text-slate-500 mt-8"><span data-en="We work in">Wij werken in</span> <a href="schilder-amsterdam.html" class="link">Amsterdam</a> <span data-en="and">en</span> <a href="schilder-rotterdam.html" class="link">Rotterdam</a>.</p>
+        </div>
+
+        <div>
+          <form id="lead-form" novalidate>
+            <div id="mode-seg" class="seg grid grid-cols-2 rounded-full border border-[#2c323c] overflow-hidden text-sm font-semibold text-slate-300 mb-8" role="group" aria-label="Soort aanvraag">
+              <button type="button" data-mode="photos" aria-pressed="true" class="py-3 rounded-full cursor-pointer flex items-center justify-center gap-2"><i data-lucide="camera" class="w-4 h-4"></i><span data-en="Send photos">Foto's sturen</span></button>
+              <button type="button" data-mode="visit" aria-pressed="false" class="py-3 rounded-full cursor-pointer flex items-center justify-center gap-2"><i data-lucide="calendar" class="w-4 h-4"></i><span data-en="On-site visit">Afspraak op locatie</span></button>
+            </div>
+            <div id="mode-photos">
+            <label id="drop" for="f-files" class="block rounded-3xl border border-dashed border-[#353b46] hover:border-slate-500 transition p-8 sm:p-10 text-center cursor-pointer">
+              <i data-lucide="upload" class="w-7 h-7 mx-auto text-slate-300"></i>
+              <span class="block text-white font-semibold mt-3" data-en="Add photos and videos">Foto's en video's toevoegen</span>
+              <span class="block text-xs text-slate-500 mt-1"><span data-en="Tap to choose or drag here · max.">Tik om te kiezen of sleep hierheen · max.</span> <span class="max-video">35</span> MB <span data-en="per video">per video</span></span>
+              <input id="f-files" type="file" accept="image/*,video/*" multiple class="sr-only" />
+            </label>
+            <div id="file-list" class="grid grid-cols-3 sm:grid-cols-4 gap-3 mt-4"></div>
+            <p id="file-msg" class="text-xs text-slate-500 mt-2"></p>
+
+            <div class="mt-10">
+              <div class="flex justify-between items-baseline"><span class="text-white font-semibold" data-en="Rooms &amp; measurements">Ruimtes &amp; maten</span><span class="text-xs text-slate-500" data-en="optional">optioneel</span></div>
+              <div id="rooms" class="mt-2"></div>
+              <button type="button" id="add-room" class="link text-sm mt-4 cursor-pointer" data-en="+ Add room">+ Ruimte toevoegen</button>
+              <p id="rooms-total" class="text-sm text-slate-400 mt-2"></p>
+            </div>
+
+            </div>
+            <div id="mode-visit" class="hidden">
+              <span class="text-white font-semibold" data-en="Choose a day">Kies een dag</span>
+              <div id="visit-days" class="swatches mt-3"></div>
+              <span class="text-white font-semibold block mt-8" data-en="Preferred time">Voorkeurstijd</span>
+              <div id="visit-slots" class="flex flex-wrap gap-2 mt-3"></div>
+              <input id="f-address" class="field mt-6" autocomplete="street-address" placeholder="Straat en huisnummer *" data-en-ph="Street and house number *" aria-label="Adres" />
+              <p class="text-xs text-slate-500 mt-3" data-en="The visit is free and without obligation. We confirm the exact time by phone or WhatsApp.">De afspraak is gratis en vrijblijvend. Wij bevestigen het exacte tijdstip per telefoon of WhatsApp.</p>
+            </div>
+
+            <div class="mt-10">
+              <span class="text-white font-semibold" data-en="What needs doing?">Wat moet er gebeuren?</span>
+              <div id="jobs" class="flex flex-wrap gap-2 mt-3"></div>
+            </div>
+
+            <textarea id="f-notes" rows="2" class="field resize-none mt-6" placeholder="Toelichting, bijv. kleurwens of gewenste startdatum" data-en-ph="Notes, e.g. colour wishes or preferred start date" aria-label="Toelichting"></textarea>
+
+            <div class="mt-8 grid sm:grid-cols-2 gap-x-6 gap-y-1">
+              <input id="f-name" class="field" autocomplete="name" placeholder="Naam *" data-en-ph="Name *" aria-label="Naam" />
+              <input id="f-phone" class="field" type="tel" autocomplete="tel" placeholder="Telefoon *" data-en-ph="Phone *" aria-label="Telefoon" />
+              <input id="f-email" class="field" type="email" autocomplete="email" placeholder="E-mail" aria-label="E-mail" />
+              <input id="f-zip" class="field uppercase" autocomplete="postal-code" placeholder="Postcode" aria-label="Postcode" />
+            </div>
+            <input id="f-website" name="website" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+            <div class="mt-6 flex flex-wrap items-center gap-3 text-sm text-slate-400">
+              <span id="pref-label">Offerte ontvangen via</span>
+              <div id="f-pref" class="seg flex rounded-full border border-[#2c323c] overflow-hidden">
+                <button type="button" aria-pressed="false" data-v="WhatsApp" class="px-4 py-2 rounded-full cursor-pointer">WhatsApp</button>
+                <button type="button" aria-pressed="true" data-v="E-mail" class="px-4 py-2 rounded-full cursor-pointer">E-mail</button>
+                <button type="button" aria-pressed="false" data-v="Bellen" class="px-4 py-2 rounded-full cursor-pointer" data-en="Phone call">Telefoon</button>
+              </div>
+            </div>
+            <p class="text-xs text-slate-500 mt-6" data-en="We only use your details and photos to prepare your quote.">Wij gebruiken uw gegevens en foto's alleen voor uw offerte.</p>
+            <div id="form-error" class="hidden text-sm text-red-400 mt-3"></div>
+            <div id="upload-progress" class="hidden mt-6">
+              <div class="h-1 bg-[#1f242c] rounded-full overflow-hidden"><div id="upload-bar" class="h-1 bg-brand-orange transition-all" style="width:0%"></div></div>
+              <p id="upload-status" class="text-xs text-slate-400 mt-2"></p>
+            </div>
+            <div class="mt-6"><button id="submit-btn" type="submit" class="btn btn-main"><span id="submit-label">Verstuur voor een offerte</span><i data-lucide="arrow-right" class="w-4 h-4"></i></button></div>
+          </form>
+
+          <div id="lead-success-msg" class="hidden">
+            <i data-lucide="check-circle-2" class="w-10 h-10 text-brand-orange"></i>
+            <p id="lead-success-title" class="font-display text-white text-3xl mt-4"></p>
+            <p id="lead-success-text" class="text-slate-300 text-lg mt-3 leading-relaxed"></p>
+            <p id="lead-success-files" class="text-sm text-slate-500 mt-3"></p>
+            <a id="wa-confirm" href="#" target="_blank" rel="noopener" class="link text-sm mt-5 inline-block" data-en="Questions in the meantime? WhatsApp us →">Vragen in de tussentijd? App ons →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIJZEN -->
+    <section id="prijzen" class="py-16 sm:py-24">
+      <div class="max-w-5xl mx-auto px-5 grid md:grid-cols-[1fr_1.4fr] gap-10">
+        <div>
+          <h2 class="font-display font-medium text-white text-3xl sm:text-5xl leading-tight" data-en="Clear prices.">Heldere prijzen.</h2>
+          <p class="text-slate-400 mt-4" data-en="Starting prices including VAT. After the free survey you receive one fixed price.">Vanaf-prijzen inclusief btw. Na de gratis opname krijgt u één vaste prijs.</p>
+        </div>
+        <table class="w-full text-sm">
+          <tbody id="price-table"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- REVIEWS (alleen als CONFIG.reviews is ingevuld) -->
+    <section id="reviews" class="hidden py-16 sm:py-24">
+      <div class="max-w-5xl mx-auto px-5">
+        <a id="rev-card" href="#" target="_blank" rel="noopener" class="block"></a>
+        <div id="rev-quotes" class="grid sm:grid-cols-2 gap-10 mt-10"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-16 sm:py-24">
+      <div class="max-w-5xl mx-auto px-5 grid md:grid-cols-[1fr_1.4fr] gap-10">
+        <h2 class="font-display font-medium text-white text-3xl sm:text-5xl leading-tight" data-en="Questions.">Vragen.</h2>
+        <div id="faq-list"></div>
+      </div>
+    </section>
+
+    <footer class="py-10 text-xs text-slate-600">
+      <div class="max-w-5xl mx-auto px-5 flex flex-wrap justify-between gap-3">
+        <span>© <span id="year">2026</span> Mazon &amp; Co Netherlands · KvK 89412055 · <button type="button" onclick="setLang(LANG==='en'?'nl':'en')" class="hover:text-slate-300 cursor-pointer">NL / EN</button></span>
+        <span class="flex gap-5">
+          <a href="schilder-amsterdam.html" class="hover:text-slate-300" data-en="Painter Amsterdam">Schilder Amsterdam</a>
+          <a href="schilder-rotterdam.html" class="hover:text-slate-300" data-en="Painter Rotterdam">Schilder Rotterdam</a>
+          <button onclick="openPartnerModal()" class="hover:text-slate-300 cursor-pointer">Partner</button>
+        </span>
+      </div>
+    </footer>
+
+    <span id="wa-float" class="hidden"></span>
+    <nav id="mobile-bar" class="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0b0d10]/95 backdrop-blur grid grid-cols-2 gap-2 px-3 pt-2" style="padding-bottom:max(10px,env(safe-area-inset-bottom))" aria-label="Snel contact">
+      <a id="wa-bar" href="#" target="_blank" rel="noopener" class="btn btn-ghost" style="min-height:46px">WhatsApp</a>
+      <a href="#offerte" class="btn btn-main" style="min-height:46px"><span data-en="Quote">Offerte</span></a>
+    </nav>
+  </main>
+
+  <!-- VIEW 2: PARTNER & AI DASHBOARD (DEMO — alleen voor intern gebruik, niet beveiligd) -->
+  <section id="partner-view" class="hidden min-h-screen bg-[#0b0d10] py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-8 border-b border-brand-border">
+        <div>
+          <div class="inline-flex items-center gap-2 text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-3 py-1 rounded-full mb-2">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            AI AUTOMATISERING ACTIEF • PARTNER TOEGANG
+          </div>
+          <h1 class="text-3xl font-black text-white">Mazon & Co — AI Command Center</h1>
+          <p class="text-sm text-slate-400">Beheer opdrachten in Amsterdam &amp; Rotterdam (≤ 1 week), automatische 9% BTW facturen en Google Reviews.</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2 bg-brand-card p-1.5 rounded-xl border border-brand-border">
+          <button onclick="switchAgentTab('jobs')" id="tab-jobs" class="px-4 py-2 rounded-lg text-sm font-bold bg-brand-orange text-white transition cursor-pointer flex items-center gap-2">
+            <i data-lucide="radar" class="w-4 h-4"></i> 1. AI Klussenjager
+          </button>
+          <button onclick="switchAgentTab('invoices')" id="tab-invoices" class="px-4 py-2 rounded-lg text-sm font-bold text-slate-300 hover:text-white transition cursor-pointer flex items-center gap-2">
+            <i data-lucide="file-text" class="w-4 h-4"></i> 2. AI Facturatie (BTW)
+          </button>
+          <button onclick="switchAgentTab('reviews')" id="tab-reviews" class="px-4 py-2 rounded-lg text-sm font-bold text-slate-300 hover:text-white transition cursor-pointer flex items-center gap-2">
+            <i data-lucide="message-square-heart" class="w-4 h-4"></i> 3. AI Reviews & WhatsApp
+          </button>
+        </div>
+      </div>
+
+      <!-- AGENT 1 -->
+      <div id="agent-jobs" class="pt-8 space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-4 bg-brand-card border border-brand-border p-5 rounded-2xl">
+          <div>
+            <h2 class="text-lg font-bold text-white">Actieve Zoekopdracht: Klussen tot 1 week in Amsterdam &amp; Rotterdam</h2>
+            <p class="text-xs text-slate-400">Scant automatisch Werkspot, Zoofy, Nextdoor en website-aanvragen op korte schilder- en reparatieklussen.</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <select id="district-filter" onchange="renderJobs()" class="bg-[#0b0d10] border border-brand-border rounded-lg px-3 py-2 text-xs text-white">
+              <option value="ALL">Alle Stadsdelen Amsterdam</option>
+              <option value="Jordaan">Jordaan / Centrum</option>
+              <option value="De Pijp">De Pijp / Zuid</option>
+              <option value="Oud-West">Oud-West</option>
+              <option value="Oost">Amsterdam Oost</option>
+              <option value="Rotterdam">Rotterdam</option>
+            </select>
+            <button onclick="scanNewLeads()" class="bg-brand-orange hover:bg-brand-orangeHover text-white text-xs font-bold px-4 py-2.5 rounded-lg flex items-center gap-1.5 cursor-pointer">
+              <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i> Scan Nieuwe Klussen
+            </button>
+          </div>
+        </div>
+        <div id="jobs-list" class="grid md:grid-cols-2 gap-6"></div>
+      </div>
+
+      <!-- AGENT 2 -->
+      <div id="agent-invoices" class="hidden pt-8">
+        <div class="grid lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-5 bg-brand-card border border-brand-border p-6 rounded-2xl space-y-4">
+            <h2 class="text-lg font-bold text-white flex items-center gap-2">
+              <i data-lucide="calculator" class="w-5 h-5 text-brand-orange"></i>
+              Nieuwe Factuur Genereren (NL)
+            </h2>
+            <p class="text-xs text-slate-400">Automatische splitsing van 9% BTW (schilderwerk woningen > 2 jaar) en 21% BTW (reparaties/materiaal).</p>
+
+            <div>
+              <label class="block text-xs text-slate-400 mb-1">Klantnaam & Adres (Amsterdam)</label>
+              <input type="text" id="inv-client" value="Fam. Van Dijk - Prinsengracht 412, Amsterdam" oninput="updateInvoicePreview()" class="w-full bg-[#0b0d10] border border-brand-border rounded-lg px-3.5 py-2.5 text-sm text-white" />
+            </div>
+
+            <div>
+              <label class="block text-xs text-slate-400 mb-1">Omschrijving Werkzaamheden (1-3 dagen)</label>
+              <input type="text" id="inv-desc" value="Binnenschilderwerk woonkamer & kozijnen (2 dagen)" oninput="updateInvoicePreview()" class="w-full bg-[#0b0d10] border border-brand-border rounded-lg px-3.5 py-2.5 text-sm text-white" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs text-slate-400 mb-1">Bedrag Excl. BTW (€)</label>
+                <input type="number" id="inv-amount" value="750" oninput="updateInvoicePreview()" class="w-full bg-[#0b0d10] border border-brand-border rounded-lg px-3.5 py-2.5 text-sm text-white" />
+              </div>
+              <div>
+                <label class="block text-xs text-slate-400 mb-1">BTW Tarief (Belastingdienst)</label>
+                <select id="inv-vat" onchange="updateInvoicePreview()" class="w-full bg-[#0b0d10] border border-brand-border rounded-lg px-3.5 py-2.5 text-sm text-white">
+                  <option value="9" selected>9% BTW (Schilderwerk woning > 2j)</option>
+                  <option value="21">21% BTW (Kleine reparaties / Zakelijk)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="pt-2 flex gap-3">
+              <button onclick="window.print()" class="flex-1 bg-brand-orange hover:bg-brand-orangeHover text-white font-bold py-3 rounded-xl text-sm flex items-center justify-center gap-2 cursor-pointer">
+                <i data-lucide="printer" class="w-4 h-4"></i> Print / Opslaan als PDF
+              </button>
+              <button onclick="sendIdealInvoice()" class="flex-1 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 rounded-xl text-sm flex items-center justify-center gap-2 cursor-pointer">
+                <i data-lucide="send" class="w-4 h-4"></i> Verstuur + iDEAL Link
+              </button>
+            </div>
+            <div id="invoice-sent-toast" class="hidden text-xs text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 p-3 rounded-lg">
+              Factuur inclusief iDEAL-betaallink verzonden per e-mail en WhatsApp!
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div id="invoice-printable" class="bg-white text-slate-900 rounded-2xl p-8 shadow-2xl">
+              <div class="flex justify-between items-start border-b border-slate-200 pb-6">
+                <div>
+                  <div class="font-black text-2xl tracking-tight text-slate-900">MAZON <span class="text-orange-600">&</span> CO</div>
+                  <div class="text-xs text-slate-500 mt-1">Schilderwerk & Kleine Reparaties • Amsterdam</div>
+                  <div class="text-xs text-slate-500">KvK: 89412055 • BTW-id: NL004128945B12</div>
+                  <div class="text-xs text-slate-500">IBAN: NL91 INGB 0004 8291 04</div>
+                </div>
+                <div class="text-right">
+                  <div class="text-xl font-black uppercase text-slate-800">FACTUUR</div>
+                  <div class="text-xs text-slate-500 mt-1">Factuurnr: <strong id="prev-inv-num">2026-0148</strong></div>
+                  <div class="text-xs text-slate-500">Datum: 19-11-2026</div>
+                  <div class="text-xs text-slate-500">Vervaldatum: 03-12-2026</div>
+                </div>
+              </div>
+
+              <div class="py-6">
+                <div class="text-xs uppercase font-bold text-slate-400 mb-1">Factuur aan:</div>
+                <div id="prev-inv-client" class="font-bold text-slate-800">Fam. Van Dijk - Prinsengracht 412, Amsterdam</div>
+              </div>
+
+              <table class="w-full text-left text-sm border-collapse">
+                <thead>
+                  <tr class="border-b-2 border-slate-200 text-xs uppercase text-slate-500">
+                    <th class="py-2">Omschrijving</th>
+                    <th class="py-2 text-right">BTW</th>
+                    <th class="py-2 text-right">Bedrag</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="border-b border-slate-100">
+                    <td id="prev-inv-desc" class="py-4 font-medium text-slate-800">Binnenschilderwerk woonkamer & kozijnen (2 dagen)</td>
+                    <td id="prev-inv-vat-badge" class="py-4 text-right text-slate-600">9%</td>
+                    <td id="prev-inv-sub" class="py-4 text-right font-semibold">€ 750,00</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="mt-6 flex justify-end">
+                <div class="w-64 space-y-2 text-sm">
+                  <div class="flex justify-between text-slate-600">
+                    <span>Subtotaal excl. BTW:</span>
+                    <span id="prev-inv-sub2">€ 750,00</span>
+                  </div>
+                  <div class="flex justify-between text-slate-600">
+                    <span id="prev-inv-vat-label">BTW (9%):</span>
+                    <span id="prev-inv-vat-amt">€ 67,50</span>
+                  </div>
+                  <div class="flex justify-between font-black text-lg text-slate-900 border-t-2 border-slate-900 pt-2">
+                    <span>Totaal te voldoen:</span>
+                    <span id="prev-inv-total">€ 817,50</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-8 pt-4 border-t border-slate-200 text-xs text-slate-500 flex justify-between items-center">
+                <span>Betaal eenvoudig via bijgevoegde iDEAL-link o.v.v. factuurnummer.</span>
+                <span class="font-semibold text-emerald-700">✓ Voldoet aan Belastingdienst eisen</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AGENT 3 -->
+      <div id="agent-reviews" class="hidden pt-8 space-y-6">
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="bg-brand-card border border-brand-border p-6 rounded-2xl space-y-4">
+            <h2 class="text-lg font-bold text-white flex items-center gap-2">
+              <i data-lucide="smartphone" class="w-5 h-5 text-emerald-400"></i>
+              Automatisch Google Review Verzoek (WhatsApp)
+            </h2>
+            <p class="text-xs text-slate-400">Stuur direct na oplevering (dag 1, 2 of 3) een persoonlijk bericht om uw 5-sterren score in Amsterdam te verhogen.</p>
+
+            <div class="grid grid-cols-2 gap-3">
+              <input type="text" id="wa-client" value="Sanne de Boer" class="bg-[#0b0d10] border border-brand-border rounded-lg px-3.5 py-2.5 text-sm text-white" placeholder="Naam klant" />
+              <input type="text" id="wa-phone" value="06 - 48291044" class="bg-[#0b0d10] border border-brand-border rounded-lg px-3.5 py-2.5 text-sm text-white" placeholder="06-nummer" />
+            </div>
+
+            <div class="bg-[#0b0d10] border border-brand-border p-4 rounded-xl text-xs text-slate-300 leading-relaxed">
+              "Hoi <span id="wa-preview-name" class="text-brand-orange font-bold">Sanne de Boer</span>! Bedankt voor de fijne samenwerking in Amsterdam. We hopen dat u blij bent met het resultaat. Zou u ons willen helpen met een korte Google-review? Dat duurt slechts 30 seconden: <u>g.page/mazon-co-amsterdam/review</u> — Groet, Team Mazon & Co"
+            </div>
+
+            <button onclick="triggerWhatsappReview()" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 rounded-xl text-sm flex items-center justify-center gap-2 cursor-pointer">
+              <i data-lucide="send" class="w-4 h-4"></i> Verstuur Review-Uitnodiging via WhatsApp
+            </button>
+            <div id="wa-toast" class="hidden text-xs text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 p-3 rounded-lg">
+              WhatsApp-bericht succesvol verzonden!
+            </div>
+          </div>
+
+          <div class="bg-brand-card border border-brand-border p-6 rounded-2xl space-y-4">
+            <h2 class="text-lg font-bold text-white flex items-center gap-2">
+              <i data-lucide="bot" class="w-5 h-5 text-brand-orange"></i>
+              AI Review Beantwoorder (NL / EN)
+            </h2>
+            <p class="text-xs text-slate-400">Beantwoordt nieuwe Google Reviews automatisch in dezelfde taal als de klant voor betere lokale SEO in Amsterdam.</p>
+            <div id="admin-reviews-list" class="space-y-3 max-h-72 overflow-y-auto pr-1"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNER LOGIN MODAL -->
+  <div id="partner-modal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-brand-card border border-brand-border rounded-2xl max-w-md w-full p-6 shadow-2xl">
+      <div class="flex justify-between items-center mb-4">
+        <h3 class="text-lg font-bold text-white flex items-center gap-2">
+          <i data-lucide="shield" class="w-5 h-5 text-brand-orange"></i>
+          Partner & AI Portaal Toegang
+        </h3>
+        <button onclick="closePartnerModal()" class="text-slate-400 hover:text-white cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <p class="text-xs text-slate-400 mb-4">
+        Voer de partner-pincode in om toegang te krijgen tot de AI Klussenjager, Facturatie (BTW) en Review-agents. (Demo PIN: <strong class="text-white">2026</strong>)
+      </p>
+      <form onsubmit="verifyPartnerPin(event)" class="space-y-4">
+        <input type="password" id="partner-pin-input" placeholder="Pincode (2026)" class="w-full bg-[#0b0d10] border border-brand-border rounded-xl px-4 py-3 text-center text-lg tracking-widest font-bold text-white focus:outline-none focus:border-brand-orange" />
+        <div id="pin-error" class="hidden text-xs text-red-400 text-center">Onjuiste pincode. Gebruik 2026.</div>
+        <button type="submit" class="w-full bg-brand-orange hover:bg-brand-orangeHover text-white font-bold py-3 rounded-xl cursor-pointer">
+          Inloggen op Dashboard
+        </button>
+      </form>
+    </div>
+  </div>
+
+
+  <script>
+/* ---- Partner & AI portaal (demo-data) ---- */
+    const jobsData = [
+      { id: 1, source: 'Werkspot NL', district: 'Jordaan', title: 'Woonkamer wanden sauzen + kleine scheurtjes vullen (55m²)', duration: '2 dagen', budget: '€ 750 - € 950', match: '98%', posted: '14 min geleden', status: 'Nieuw' },
+      { id: 2, source: 'Website Aanvraag', district: 'De Pijp', title: 'Houtrot herstel 2 kozijnen + binnenzijde lakken', duration: '2 dagen', budget: '€ 680 - € 850', match: '95%', posted: '38 min geleden', status: 'Nieuw' },
+      { id: 3, source: 'Nextdoor Amsterdam', district: 'Oud-West', title: 'Appartement verhuisklaar maken (plafonds + wanden wit)', duration: '3 dagen', budget: '€ 1.150 - € 1.350', match: '94%', posted: '1 uur geleden', status: 'Nieuw' },
+      { id: 4, source: 'Zoofy', district: 'Oost', title: '3 binnendeuren schuren, aflakken en klinken afstellen', duration: '1 dag', budget: '€ 390 - € 480', match: '92%', posted: '2 uur geleden', status: 'Nieuw' }
+    ];
+
+    const reviewsData = [
+      { id: 1, author: 'Lotte Vermeer', district: 'Jordaan, Amsterdam', rating: 5, lang: 'NL', text: 'Binnen 2 dagen was onze hele woonkamer strak geschilderd en waren alle scheuren netjes weggewerkt. Super netjes gewerkt en duidelijke 9% BTW factuur!', reply: 'Bedankt Lotte! Fijn dat jullie zo blij zijn met het resultaat in de Jordaan. Graag tot een volgende keer!' },
+      { id: 2, author: 'James & Claire', district: 'De Pijp, Amsterdam', rating: 5, lang: 'EN', text: 'Mazon & Co fixed our window frames and painted our apartment in just 3 days before we moved in. Reliable, fast and spotless!', reply: 'Thank you James & Claire! Enjoy your freshly painted home in De Pijp. Welcome to the neighborhood!' },
+      { id: 3, author: 'Mark Hendriks', district: 'Oud-West, Amsterdam', rating: 5, lang: 'NL', text: 'Geen maanden wachttijd zoals bij andere bedrijven. Maandag gebeld, donderdag alles klaar. Topkwaliteit schilderwerk.', reply: '' }
+    ];
+
+    function openPartnerModal() {
+      document.getElementById('partner-modal').classList.remove('hidden');
+      document.getElementById('partner-pin-input').focus();
+    }
+
+    function closePartnerModal() {
+      document.getElementById('partner-modal').classList.add('hidden');
+      document.getElementById('pin-error').classList.add('hidden');
+    }
+
+    function verifyPartnerPin(e) {
+      e.preventDefault();
+      const pin = document.getElementById('partner-pin-input').value;
+      if (pin === '2026') {
+        closePartnerModal();
+        switchView('partner');
+      } else {
+        document.getElementById('pin-error').classList.remove('hidden');
+      }
+    }
+
+    function switchView(view) {
+      const publicView = document.getElementById('public-view');
+      const partnerView = document.getElementById('partner-view');
+      const publicNav = document.getElementById('public-nav');
+      const backBtn = document.getElementById('back-to-site-btn');
+      const ctaBtn = document.getElementById('header-cta-btn');
+
+      if (view === 'partner') {
+        publicView.classList.add('hidden');
+        partnerView.classList.remove('hidden');
+        publicNav.style.display = 'none'; document.getElementById('wa-float').style.display = 'none'; document.getElementById('mobile-bar').style.display = 'none';
+        ctaBtn.classList.add('hidden');
+        backBtn.classList.remove('hidden');
+      } else {
+        partnerView.classList.add('hidden');
+        publicView.classList.remove('hidden');
+        publicNav.style.display = ''; document.getElementById('wa-float').style.display = CONFIG.whatsapp ? '' : 'none'; document.getElementById('mobile-bar').style.display = '';
+        ctaBtn.classList.remove('hidden');
+        backBtn.classList.add('hidden');
+      }
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+      if (view === 'public' && typeof studio !== 'undefined' && studio) studio.mark();
+    }
+
+    function switchAgentTab(tab) {
+      ['jobs', 'invoices', 'reviews'].forEach(t => {
+        document.getElementById(`agent-${t}`).classList.add('hidden');
+        const btn = document.getElementById(`tab-${t}`);
+        btn.classList.remove('bg-brand-orange', 'text-white');
+        btn.classList.add('text-slate-300');
+      });
+
+      document.getElementById(`agent-${tab}`).classList.remove('hidden');
+      const activeBtn = document.getElementById(`tab-${tab}`);
+      activeBtn.classList.add('bg-brand-orange', 'text-white');
+      activeBtn.classList.remove('text-slate-300');
+    }
+
+    function renderJobs() {
+      const filter = document.getElementById('district-filter').value;
+      const container = document.getElementById('jobs-list');
+      const filtered = filter === 'ALL' ? jobsData : jobsData.filter(j => j.district.includes(filter));
+
+      container.innerHTML = filtered.map(job => `
+        <div class="bg-brand-card border border-brand-border rounded-2xl p-5 flex flex-col justify-between gap-4">
+          <div>
+            <div class="flex items-center justify-between text-xs mb-2">
+              <span class="bg-slate-800 text-slate-300 px-2.5 py-1 rounded-md font-semibold">${job.source} • ${job.district}</span>
+              <span class="text-emerald-400 font-bold">Match: ${job.match}</span>
+            </div>
+            <h3 class="font-bold text-white text-base">${job.title}</h3>
+            <div class="flex items-center gap-4 text-xs text-slate-400 mt-2">
+              <span class="text-brand-orange font-bold">⏱ ${job.duration}</span>
+              <span>💰 ${job.budget}</span>
+              <span>🕒 ${job.posted}</span>
+            </div>
+          </div>
+          <div class="flex items-center justify-between border-t border-brand-border pt-3">
+            <span class="text-xs font-semibold ${job.status === 'Offerte Verzonden' ? 'text-emerald-400' : 'text-amber-400'}">
+              Status: ${job.status}
+            </span>
+            <button onclick="sendAiProposal(${job.id})" class="bg-brand-orange hover:bg-brand-orangeHover text-white text-xs font-bold px-3.5 py-2 rounded-lg cursor-pointer">
+              ${job.status === 'Offerte Verzonden' ? '✓ Voorstel Verzonden' : 'AI Offerte Versturen (1-klik)'}
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function sendAiProposal(id) {
+      const job = jobsData.find(j => j.id === id);
+      if (job) {
+        job.status = 'Offerte Verzonden';
+        renderJobs();
+      }
+    }
+
+    function scanNewLeads() {
+      jobsData.unshift({
+        id: Date.now(),
+        source: 'Werkspot Spoed',
+        district: 'Jordaan',
+        title: 'Trappenhuis + hal sauzen in RAL 9010 (max 2 dagen)',
+        duration: '2 dagen',
+        budget: '€ 790 - € 920',
+        match: '99%',
+        posted: 'Zojuist gescand',
+        status: 'Nieuw'
+      });
+      renderJobs();
+    }
+
+    function updateInvoicePreview() {
+      const client = document.getElementById('inv-client').value;
+      const desc = document.getElementById('inv-desc').value;
+      const amount = parseFloat(document.getElementById('inv-amount').value) || 0;
+      const vatRate = parseInt(document.getElementById('inv-vat').value);
+
+      const vatAmt = amount * (vatRate / 100);
+      const total = amount + vatAmt;
+
+      document.getElementById('prev-inv-client').innerText = client;
+      document.getElementById('prev-inv-desc').innerText = desc;
+      document.getElementById('prev-inv-vat-badge').innerText = `${vatRate}%`;
+      document.getElementById('prev-inv-sub').innerText = `€ ${amount.toFixed(2).replace('.', ',')}`;
+      document.getElementById('prev-inv-sub2').innerText = `€ ${amount.toFixed(2).replace('.', ',')}`;
+      document.getElementById('prev-inv-vat-label').innerText = `BTW (${vatRate}%):`;
+      document.getElementById('prev-inv-vat-amt').innerText = `€ ${vatAmt.toFixed(2).replace('.', ',')}`;
+      document.getElementById('prev-inv-total').innerText = `€ ${total.toFixed(2).replace('.', ',')}`;
+    }
+
+    function sendIdealInvoice() {
+      const toast = document.getElementById('invoice-sent-toast');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 4000);
+    }
+
+    function renderAdminReviews() {
+      const list = document.getElementById('admin-reviews-list');
+      list.innerHTML = reviewsData.map(r => `
+        <div class="bg-[#0b0d10] border border-brand-border p-3.5 rounded-xl text-xs space-y-2">
+          <div class="flex justify-between">
+            <strong class="text-white">${r.author} (${r.lang})</strong>
+            <span class="text-amber-400">★★★★★</span>
+          </div>
+          <p class="text-slate-400">"${r.text}"</p>
+          ${r.reply
+            ? `<div class="bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 p-2 rounded"><strong>AI Antwoord:</strong> ${r.reply}</div>`
+            : `<button onclick="autoReplyReview(${r.id})" class="bg-brand-orange text-white font-bold px-3 py-1.5 rounded cursor-pointer">Genereer AI Antwoord (${r.lang})</button>`
+          }
+        </div>
+      `).join('');
+    }
+
+    function autoReplyReview(id) {
+      const rev = reviewsData.find(r => r.id === id);
+      if (rev) {
+        rev.reply = rev.lang === 'NL'
+          ? `Hartelijk dank ${rev.author}! Wij vonden het een mooie klus in ${rev.district}. Veel plezier met het strakke resultaat!`
+          : `Thank you very much ${rev.author}! Glad we could complete your project quickly in ${rev.district}.`;
+        renderAdminReviews();
+      }
+    }
+
+    function triggerWhatsappReview() {
+      const name = document.getElementById('wa-client').value;
+      document.getElementById('wa-preview-name').innerText = name;
+      const toast = document.getElementById('wa-toast');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 4000);
+    }
+
+const CONFIG = {
+  whatsapp: '31684182792',
+  whatsappIntl: '31687843191',      // WhatsApp/telefoon voor Engels en Spaans (wordt gebruikt als de site in het Engels staat)
+  endpoint: 'https://script.google.com/macros/s/AKfycbz-1-kiBsNdBCzut_Oy5bahHMzhvfyQ5t-ZrVepNztPyRaHL0wVhjnduZYfBrw5yIbq/exec',                     // ← URL van uw Google Apps Script web-app (eindigt op /exec). Leeg = demo, er wordt niets verstuurd.
+  quoteHours: 24,                   // belofte aan de klant: offerte binnen X uur
+  maxVideoMB: 35,                   // maximale grootte per video
+  maxFiles: 20,                     // maximaal aantal bestanden per aanvraag
+  imageMaxPx: 2000,
+  // Afspraak op locatie
+  visitDays: 12,                    // aantal dagen vooruit om uit te kiezen
+  visitWeekdays: [1, 2, 3, 4, 5, 6],// 0 = zondag … 6 = zaterdag
+  visitSlots: ['08:00–10:00', '10:00–12:00', '13:00–15:00', '15:00–17:00', '17:00–19:00'],
+  visitConfirmHours: 24,            // belofte: afspraak bevestigd binnen X uur                 // foto's worden verkleind tot deze breedte/hoogte (sneller uploaden)          // WhatsApp-nummer in internationaal formaat, zonder + of spaties
+  trimRate: 65,                     // € excl. btw per kozijn binnen lakken (Werkspot-gemiddelde € 35–75)
+  trimPerDay: 3,                    // kozijnen/deuren per dag
+  minJob: 350,                      // minimale klusprijs € excl. btw
+  // € per m² excl. btw (arbeid + materiaal), btw-tarief, m² per dag
+  materials: {
+    latex:  { nl: 'Latex mat',        en: 'Matt latex',      eur: 22,  vat: 9,  perDay: 45, rough: .95 },
+    satin:  { nl: 'Zijdeglans latex', en: 'Eggshell latex',  eur: 26,  vat: 9,  perDay: 38, rough: .42 },
+    kalk:   { nl: 'Kalkverf',         en: 'Limewash',        eur: 42,  vat: 9,  perDay: 18, rough: 1 },
+    beton:  { nl: 'Betonlook',        en: 'Concrete look',   eur: 85,  vat: 9,  perDay: 8,  rough: .78 },
+    brick:  { nl: 'Baksteen geverfd', en: 'Painted brick',   eur: 30,  vat: 9,  perDay: 22, rough: .9 },
+    lambris:{ nl: 'Lambrisering',     en: 'Wall panelling',  eur: 120, vat: 21, perDay: 6,  rough: .55 }
+  },
+  // Prijslijst op de site: [NL, EN, eenheid NL, eenheid EN, € excl. btw, btw%]
+  priceList: [
+    ['Muren latex, 2 lagen', 'Walls, latex, 2 coats', 'per m²', 'per m²', 22, 9],
+    ['Plafond wit', 'Ceiling, white', 'per m²', 'per m²', 19, 9],
+    ['Kozijn binnen lakken', 'Interior frame, gloss', 'per stuk', 'each', 65, 9],
+    ['Binnendeur lakken (2 zijden)', 'Interior door (both sides)', 'per stuk', 'each', 85, 9],
+    ['Kalkverf of betonlook', 'Limewash or concrete look', 'per m²', 'per m²', 42, 9],
+    ['Houtrot herstellen', 'Wood-rot repair', 'per plek', 'per spot', 95, 21]
+  ],
+  // ECHTE reviews: vul uw Werkspot-profiel in. Leeg = sectie blijft verborgen. Nooit verzinnen.
+  reviews: {
+    platform: 'Werkspot',
+    url: '',        // bijv. 'https://www.werkspot.nl/profiel/...'
+    score: null,    // bijv. 4.9  (zoals op uw profiel)
+    count: null,    // bijv. 12
+    quotes: []      // [{ text: 'letterlijke review', name: 'Voornaam', place: 'Amsterdam-Oost', date: 'okt 2026' }]
+  },
+  colors: [
+    ['RAL 9010', 'Zuiver wit',     'Pure white',     '#f1ece1'],
+    ['RAL 9001', 'Crèmewit',       'Cream',          '#e9e0d2'],
+    ['RAL 1013', 'Parelwit',       'Oyster white',   '#e3d9c6'],
+    ['RAL 7044', 'Zijdegrijs',     'Silk grey',      '#b7b3a8'],
+    ['RAL 7036', 'Platinagrijs',   'Platinum grey',  '#9a9697'],
+    ['RAL 7016', 'Antracietgrijs', 'Anthracite',     '#383e42'],
+    ['RAL 6021', 'Bleekgroen',     'Pale green',     '#89ac76'],
+    ['RAL 6009', 'Dennengroen',    'Fir green',      '#27352a'],
+    ['RAL 5014', 'Duifblauw',      'Pigeon blue',    '#637d96'],
+    ['RAL 5011', 'Staalblauw',     'Steel blue',     '#1a2b3c'],
+    ['RAL 3012', 'Beigerood',      'Beige red',      '#c1876b'],
+    ['RAL 1024', 'Okergeel',       'Ochre',          '#af8a54']
+  ]
+};
+
+
+let LANG = 'nl';
+const L = (nl, en) => LANG === 'en' ? en : nl;
+const eur = n => '€ ' + Math.round(n).toLocaleString('nl-NL');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const waNumber = () => (LANG === 'en' && CONFIG.whatsappIntl) || CONFIG.whatsapp;
+const waLink = t => waNumber() ? `https://wa.me/${waNumber()}?text=${encodeURIComponent(t)}` : '#';
+const validPhone = v => /^(\+31|0031|0)[1-9][0-9\s-]{7,11}$/.test(v.trim().replace(/\s+/g, ' '));
+function track(event, data) { try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event }, data || {})); } catch (e) { } }
+
+const FAQ = [
+  ['Wanneer betaal ik 9% btw?', 'Voor schilderen en stukadoren van een woning ouder dan 2 jaar, inclusief de verf. Timmerwerk, andere reparaties en nieuwbouw vallen onder 21%. Op de offerte staan beide apart.',
+   'When do I pay 9% VAT?', 'For painting and plastering a home older than 2 years, paint included. Carpentry, other repairs and new-builds are 21%. The quote shows both separately.'],
+  ['Hoe snel kunnen jullie beginnen?', 'Kleine klussen plannen wij meestal binnen 1 tot 2 weken in. De startdatum staat in de offerte.',
+   'How soon can you start?', 'Small jobs are usually scheduled within 1 to 2 weeks. The start date is in the quote.'],
+  ['Werken jullie in grachtenpanden en met VvE’s?', 'Ja. Wij gebruiken dampopen verf voor oude muren en maken offertes op naam van de VvE.',
+   'Do you work in canal houses and with VvEs?', 'Yes. We use breathable paint for old walls and quote in the name of the VvE.'],
+  ['Wat gebeurt er met mijn foto\'s?', 'Wij gebruiken ze alleen om uw offerte te maken. Ze worden niet gedeeld en na afloop van de klus verwijderd als u dat wilt.',
+   'What happens to my photos?', 'We only use them to prepare your quote. They are not shared and are deleted after the job if you wish.'],
+  ['Spreken jullie Engels?', 'Ja, Nederlands, Engels en Spaans. Offerte en factuur kunnen in het Engels.',
+   'Do you speak English?', 'Yes, Dutch, English and Spanish. Quote and invoice can be in English.']
+];
+
+function renderContent() {
+  const r0 = CONFIG.priceList[0];
+  document.getElementById('hero-from').textContent = L(`Muren vanaf € ${Math.round(r0[4] * (1 + r0[5] / 100))} per m² incl. btw.`, `Walls from € ${Math.round(r0[4] * (1 + r0[5] / 100))} per m² incl. VAT.`);
+  document.getElementById('price-table').innerHTML = CONFIG.priceList.map(r => `
+    <tr class="border-b border-[#1f242c]">
+      <td class="py-4 text-slate-200">${L(r[0], r[1])}${r[5] === 21 ? ` <span class="text-xs text-slate-500">· ${L('21% btw', '21% VAT')}</span>` : ''}</td>
+      <td class="py-4 text-slate-500 whitespace-nowrap px-4">${L(r[2], r[3])}</td>
+      <td class="py-4 text-right text-white num">${eur(r[4] * (1 + r[5] / 100))}</td>
+    </tr>`).join('');
+  document.getElementById('faq-list').innerHTML = FAQ.map(f => `
+    <details class="border-b border-[#1f242c]">
+      <summary class="py-5 flex justify-between items-center gap-4 text-slate-100">${L(f[0], f[2])}<i data-lucide="plus" class="chev w-4 h-4 text-slate-500 shrink-0 transition"></i></summary>
+      <p class="pb-5 text-slate-400 leading-relaxed">${L(f[1], f[3])}</p>
+    </details>`).join('');
+  const R = CONFIG.reviews, has = R.url && R.score;
+  document.getElementById('reviews').classList.toggle('hidden', !has);
+  const hr = document.getElementById('hero-rating'); hr.classList.toggle('hidden', !has); hr.classList.toggle('inline-block', !!has);
+  if (has) {
+    const sc = Number(R.score).toLocaleString('nl-NL', { minimumFractionDigits: 1 });
+    hr.innerHTML = `<span class="text-amber-400">★</span> ${sc} ${L('op', 'on')} ${esc(R.platform)}${R.count ? ` · ${R.count} reviews` : ''}`;
+    const card = document.getElementById('rev-card'); card.href = R.url;
+    card.innerHTML = `<span class="font-display text-white text-5xl sm:text-7xl num">${sc}</span><span class="text-slate-500 text-xl"> / 5</span>
+      <span class="block text-slate-400 mt-2">${R.count ? R.count + ' ' : ''}${L('reviews op', 'reviews on')} ${esc(R.platform)} <span class="link">${L('lees ze allemaal', 'read them all')}</span></span>`;
+    document.getElementById('rev-quotes').innerHTML = R.quotes.slice(0, 4).map(q => `
+      <figure><blockquote class="text-slate-200 leading-relaxed">“${esc(q.text)}”</blockquote>
+      <figcaption class="text-sm text-slate-500 mt-3">${esc(q.name)}${q.place ? ', ' + esc(q.place) : ''}</figcaption></figure>`).join('');
+  }
+}
+
+function setupWhatsApp() {
+  const base = L('Hallo Mazon & Co, ik wil graag een offerte. Hierbij foto\'s van de ruimte.', 'Hi Mazon & Co, I would like a quote. Here are photos of the room.');
+  ['wa-side', 'wa-bar'].forEach(id => { const a = document.getElementById(id); if (!a) return; a.href = waLink(base); if (!CONFIG.whatsapp) a.style.display = 'none'; });
+}
+function pushJob(job) { if (typeof jobsData !== 'undefined') { jobsData.unshift(Object.assign({ id: Date.now(), duration: '—', budget: '—', match: '100%', posted: 'Zojuist', status: 'Nieuw' }, job)); if (typeof renderJobs === 'function') renderJobs(); } }
+
+function setLang(l) {
+  LANG = l; document.documentElement.lang = l;
+  document.querySelectorAll('[data-en]').forEach(el => { if (el.dataset.nl === undefined) el.dataset.nl = el.innerHTML; el.innerHTML = l === 'en' ? el.dataset.en : el.dataset.nl; });
+  document.querySelectorAll('[data-en-ph]').forEach(el => { if (el.dataset.nlPh === undefined) el.dataset.nlPh = el.placeholder; el.placeholder = l === 'en' ? el.dataset.enPh : el.dataset.nlPh; });
+  document.getElementById('lang-nl').setAttribute('aria-pressed', l === 'nl');
+  document.getElementById('lang-en').setAttribute('aria-pressed', l === 'en');
+  try { localStorage.setItem('mazon-lang', l); } catch (e) { }
+  renderContent(); setupWhatsApp(); renderUploadLang();
+  if (window.lucide) lucide.createIcons();
+}
+
+document.addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a'); if (!a) return;
+  if (a.href.startsWith('tel:')) track('click_call');
+  if (a.href.includes('wa.me')) track('click_whatsapp', { where: a.id || '' });
+});
+document.addEventListener('DOMContentLoaded', () => {
+  document.getElementById('year').textContent = new Date().getFullYear();
+  drawSkyline();
+  document.getElementById('quick-form').addEventListener('submit', handleQuick);
+  document.getElementById('lead-form').addEventListener('submit', handleLeadSubmit);
+  document.querySelectorAll('#f-pref button').forEach(b => b.addEventListener('click', () => { contactPref = b.dataset.v; document.querySelectorAll('#f-pref button').forEach(x => x.setAttribute('aria-pressed', x === b)); }));
+  try { initUpload(); } catch (e) { console.error(e); }
+  let l = 'nl'; try { l = localStorage.getItem('mazon-lang') || 'nl'; } catch (e) { }
+  setLang(l);
+  if (typeof renderJobs === 'function') renderJobs();
+  if (typeof renderAdminReviews === 'function') renderAdminReviews();
+});
+
+function rng(seed) { return () => (seed = (seed * 16807) % 2147483647) / 2147483647; }
+function drawSkyline() {
+  const svg = document.getElementById('skyline');
+  const r = rng(7), G = 252;
+  let out = `<defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#11141a" stop-opacity="0"/><stop offset="1" stop-color="#1a1410"/></linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1a22"/><stop offset="1" stop-color="#0b0d10"/></linearGradient>
+  </defs><rect width="1200" height="300" fill="url(#sky)"/>`;
+  const fac = ['#2a211d', '#1f2427', '#2d2622', '#232a26', '#2b2420', '#1d2125'];
+  let x = -6, i = 0, wins = '';
+  while (x < 655) {
+    const w = 46 + Math.floor(r() * 26), h = 120 + Math.floor(r() * 70), top = G - h, type = i % 4;
+    const c = fac[i % fac.length], m = x + w / 2;
+    let p;
+    if (type === 0) { const s = w / 8, k = 14; p = `M${x},${G} V${top} H${x + s} V${top - k} H${x + 2 * s} V${top - 2 * k} H${x + 3 * s} V${top - 3 * k} H${x + 5 * s} V${top - 2 * k} H${x + 6 * s} V${top - k} H${x + 7 * s} V${top} H${x + w} V${G} Z`; }
+    else if (type === 1) { p = `M${x},${G} V${top} H${x + w * .22} C${x + w * .22},${top - 18} ${x + w * .3},${top - 30} ${x + w * .3},${top - 44} H${x + w * .7} C${x + w * .7},${top - 30} ${x + w * .78},${top - 18} ${x + w * .78},${top} H${x + w} V${G} Z`; }
+    else if (type === 2) { p = `M${x},${G} V${top} L${m},${top - 46} L${x + w},${top} V${G} Z`; }
+    else { p = `M${x},${G} V${top - 6} H${x + w + 3} V${top} H${x + w} V${G} Z`; }
+    out += `<path d="${p}" fill="${c}" stroke="#0b0d10" stroke-width="2"/>`;
+    out += `<line x1="${m}" y1="${top - 8}" x2="${m}" y2="${top + 6}" stroke="#0b0d10" stroke-width="3"/>`;
+    const floors = Math.floor((h - 26) / 30);
+    for (let f = 0; f < floors; f++) for (let k = 0; k < 3; k++) {
+      const wx = x + w * (.16 + k * .27), wy = top + 14 + f * 30, lit = r() > .62;
+      out += `<rect x="${wx.toFixed(1)}" y="${wy}" width="${(w * .17).toFixed(1)}" height="18" rx="1.5" fill="${lit ? '#f9a35b' : '#11151a'}" opacity="${lit ? .9 : 1}"/>`;
+      if (lit && f > floors - 3) wins += `<rect x="${wx.toFixed(1)}" y="${G + 8 + (floors - f) * 7}" width="${(w * .17).toFixed(1)}" height="2" fill="#f9a35b" opacity=".35"/>`;
+    }
+    x += w; i++;
+  }
+  // Rotterdam: kubuswoningen, Erasmusbrug, torens
+  for (let k = 0; k < 4; k++) {
+    const cx = 735 + k * 34, cy = 196 + (k % 2) * 6;
+    out += `<rect x="${cx - 2}" y="${cy}" width="4" height="${G - cy}" fill="#2a2622"/>
+      <rect x="${cx - 17}" y="${cy - 17}" width="34" height="34" transform="rotate(45 ${cx} ${cy})" fill="#e7b04a" stroke="#0b0d10" stroke-width="2"/>
+      <rect x="${cx - 4}" y="${cy - 6}" width="8" height="8" transform="rotate(45 ${cx} ${cy - 2})" fill="#0b0d10" opacity=".6"/>`;
+  }
+  const towers = [[1065, 70, 48], [1110, 40, 42], [1150, 95, 46]];
+  towers.forEach(([tx, ty, tw]) => {
+    out += `<rect x="${tx}" y="${ty}" width="${tw}" height="${G - ty}" fill="#1c2229" stroke="#0b0d10" stroke-width="2"/>`;
+    for (let yy = ty + 10; yy < G - 8; yy += 12) out += `<rect x="${tx + 6}" y="${yy}" width="${tw - 12}" height="3" fill="${r() > .5 ? '#f9a35b' : '#2c343d'}" opacity=".7"/>`;
+  });
+  // Erasmusbrug
+  const px = 940, py = 70, deck = 236;
+  out += `<path d="M${px - 6},${deck} L${px + 8},${py + 40} L${px + 30},${py} L${px + 36},${py + 4} L${px + 16},${py + 44} L${px + 6},${deck} Z" fill="#dfe6ee"/>`;
+  for (let k = 1; k <= 9; k++) {
+    out += `<line x1="${px + 30}" y1="${py + 4}" x2="${px + 30 + k * 14}" y2="${deck}" stroke="#cfd8e3" stroke-width="1" opacity=".75"/>`;
+    out += `<line x1="${px + 6}" y1="${py + 60}" x2="${px - 10 - k * 13}" y2="${deck}" stroke="#cfd8e3" stroke-width="1" opacity=".5"/>`;
+  }
+  out += `<rect x="800" y="${deck}" width="270" height="6" fill="#dfe6ee"/>`;
+  out += `<rect y="${G}" width="1200" height="${300 - G}" fill="url(#water)"/>${wins}
+    <path d="M0 ${G + 22} q30 -4 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke="#1d2c38" fill="none"/>`;
+  out += `<text x="20" y="${G + 38}" fill="#64748b" font-size="13" font-weight="600" font-family="Inter">Amsterdam</text>
+    <text x="1180" y="${G + 38}" text-anchor="end" fill="#64748b" font-size="13" font-weight="600" font-family="Inter">Rotterdam</text>`;
+  svg.innerHTML = out;
+}
+
+
+
+/* ---------------- Offerte: foto's, video's & maten → Gmail (via Google Apps Script) ---------------- */
+const MB = 1024 * 1024;
+const JOBS = [['Muren', 'Walls'], ['Plafonds', 'Ceilings'], ['Kozijnen', 'Window frames'], ['Deuren', 'Doors'], ['Kalkverf / betonlook', 'Limewash / concrete look'], ['Reparaties', 'Repairs'], ['Houtrot', 'Wood rot']];
+const UP = { files: [], rooms: [], jobs: new Set(), sid: '' };
+let contactPref = 'E-mail';
+
+function fmtMB(b) { return (b / MB).toLocaleString('nl-NL', { maximumFractionDigits: 1 }) + ' MB'; }
+function newSid() { return (Date.now().toString(36) + Math.random().toString(36).slice(2, 10)).replace(/[^a-z0-9]/g, '').slice(0, 24); }
+
+function addFiles(list) {
+  const msg = [];
+  for (const f of list) {
+    const isImg = f.type.startsWith('image/'), isVid = f.type.startsWith('video/');
+    if (!isImg && !isVid) { msg.push(L(`${f.name}: alleen foto's en video's`, `${f.name}: photos and videos only`)); continue; }
+    if (isVid && f.size > CONFIG.maxVideoMB * MB) { msg.push(L(`${f.name} is te groot (${fmtMB(f.size)}). Stuur deze video via WhatsApp of maak een kortere.`, `${f.name} is too large (${fmtMB(f.size)}). Send this video via WhatsApp or record a shorter one.`)); continue; }
+    if (isImg && f.size > 40 * MB) { msg.push(L(`${f.name} is te groot.`, `${f.name} is too large.`)); continue; }
+    if (UP.files.length >= CONFIG.maxFiles) { msg.push(L(`Maximaal ${CONFIG.maxFiles} bestanden.`, `Maximum ${CONFIG.maxFiles} files.`)); break; }
+    UP.files.push({ file: f, url: URL.createObjectURL(f), video: isVid });
+  }
+  renderFiles(msg.join(' '));
+  track('upload_add', { count: UP.files.length });
+}
+function renderFiles(extra) {
+  document.getElementById('file-list').innerHTML = UP.files.map((f, i) => `
+    <div class="relative aspect-square rounded-2xl overflow-hidden bg-[#13161b]">
+      ${f.video ? `<video src="${f.url}#t=0.1" muted playsinline preload="metadata" class="w-full h-full object-cover"></video><span class="absolute left-2 bottom-2 chip rounded-full px-2 py-0.5 text-[11px] text-white">video</span>` : `<img src="${f.url}" alt="" class="w-full h-full object-cover">`}
+      <button type="button" data-rm="${i}" class="absolute right-1.5 top-1.5 w-8 h-8 chip rounded-full text-white text-lg leading-none cursor-pointer" aria-label="${L('Verwijderen', 'Remove')}">×</button>
+    </div>`).join('');
+  const n = UP.files.length;
+  document.getElementById('file-msg').textContent = (extra ? extra + ' ' : '') + (n ? `${n} ${L(n === 1 ? 'bestand' : 'bestanden', n === 1 ? 'file' : 'files')} · ${fmtMB(UP.files.reduce((a, f) => a + f.file.size, 0))}` : '');
+}
+function roomRow(r, i) {
+  const inp = (k, ph) => `<input data-r="${i}" data-k="${k}" type="number" inputmode="decimal" step="0.1" min="0" value="${r[k] || ''}" placeholder="${ph}" class="field text-center" aria-label="${ph}" />`;
+  return `<div class="grid grid-cols-[1.6fr_1fr_1fr_1fr_auto] gap-3 items-end">
+    <input data-r="${i}" data-k="name" value="${esc(r.name || '')}" placeholder="${L('Ruimte', 'Room')}" class="field" aria-label="${L('Ruimte', 'Room')}" />
+    ${inp('l', L('Lengte m', 'Length m'))}${inp('b', L('Breedte m', 'Width m'))}${inp('h', L('Hoogte m', 'Height m'))}
+    <button type="button" data-rr="${i}" class="w-10 h-11 text-slate-500 hover:text-white text-xl cursor-pointer" aria-label="${L('Verwijderen', 'Remove')}">×</button>
+  </div>`;
+}
+function renderRooms() {
+  document.getElementById('rooms').innerHTML = UP.rooms.map(roomRow).join('');
+  roomsTotal();
+}
+function roomCalc(r) { const l = +r.l || 0, b = +r.b || 0, h = +r.h || 0; return { wall: 2 * (l + b) * h, ceil: l * b }; }
+function roomsTotal() {
+  let w = 0, c = 0; UP.rooms.forEach(r => { const x = roomCalc(r); w += x.wall; c += x.ceil; });
+  document.getElementById('rooms-total').textContent = w || c ? L(`± ${Math.round(w)} m² muur en ${Math.round(c)} m² plafond (zonder aftrek van ramen en deuren)`, `± ${Math.round(w)} m² of wall and ${Math.round(c)} m² of ceiling (windows and doors not deducted)`) : '';
+}
+function renderJobChips() {
+  document.getElementById('jobs').innerHTML = JOBS.map(j => `<button type="button" data-job="${j[0]}" aria-pressed="${UP.jobs.has(j[0])}" class="px-4 py-2 rounded-full border border-[#2c323c] text-sm text-slate-300 cursor-pointer aria-pressed:bg-white aria-pressed:text-slate-900 aria-pressed:border-white">${L(j[0], j[1])}</button>`).join('');
+}
+
+function compressImage(file) {
+  return new Promise(resolve => {
+    if (file.type === 'image/gif') return resolve(file);
+    const img = new Image(), url = URL.createObjectURL(file);
+    img.onload = () => {
+      const max = CONFIG.imageMaxPx, s = Math.min(1, max / Math.max(img.width, img.height));
+      if (s === 1 && file.size < 2.5 * MB) { URL.revokeObjectURL(url); return resolve(file); }
+      const c = document.createElement('canvas'); c.width = Math.round(img.width * s); c.height = Math.round(img.height * s);
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
+      c.toBlob(b => resolve(b && b.size < file.size ? new File([b], file.name.replace(/\.\w+$/, '') + '.jpg', { type: 'image/jpeg' }) : file), 'image/jpeg', .82);
+    };
+    img.onerror = () => { URL.revokeObjectURL(url); resolve(file); };
+    img.src = url;
+  });
+}
+const toB64 = blob => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(',')[1]); r.onerror = rej; r.readAsDataURL(blob); });
+async function post(payload) {
+  const r = await fetch(CONFIG.endpoint, { method: 'POST', body: JSON.stringify(payload) });
+  const j = await r.json(); if (!j.ok) throw new Error(j.error || 'server'); return j;
+}
+function leadData(type) {
+  const v = id => (document.getElementById(id)?.value || '').trim();
+  return {
+    type, page: (typeof PAGE_CITY !== 'undefined' ? PAGE_CITY : 'Home'), lang: LANG,
+    name: v('f-name'), phone: v('f-phone'), email: v('f-email'), zip: v('f-zip').toUpperCase(), pref: contactPref,
+    jobs: [...UP.jobs], notes: v('f-notes'),
+    visit: MODE === 'visit' ? { date: VISIT.date, dateLabel: VISIT.date ? dayLabel(VISIT.date) : '', slot: VISIT.slot, address: v('f-address') } : null,
+    rooms: UP.rooms.filter(r => r.name || r.l || r.b || r.h).map(r => { const x = roomCalc(r); return { name: r.name || '', l: r.l || '', b: r.b || '', h: r.h || '', wall: Math.round(x.wall), ceil: Math.round(x.ceil) }; })
+  };
+}
+function setProgress(pct, text) {
+  document.getElementById('upload-progress').classList.remove('hidden');
+  document.getElementById('upload-bar').style.width = pct + '%';
+  document.getElementById('upload-status').textContent = text;
+}
+function showSuccess(lead, nFiles) {
+  const via = lead.pref === 'E-mail' && lead.email ? lead.email : lead.pref === 'WhatsApp' ? L('WhatsApp op ', 'WhatsApp on ') + lead.phone : lead.phone;
+  document.getElementById('lead-success-title').textContent = L(`Bedankt, ${lead.name.split(' ')[0]}.`, `Thank you, ${lead.name.split(' ')[0]}.`);
+  document.getElementById('lead-success-text').textContent = lead.visit
+    ? L(`Uw voorkeur: ${lead.visit.dateLabel}, ${lead.visit.slot}. Wij bevestigen de afspraak binnen ${CONFIG.visitConfirmHours} uur via ${via}.`, `Your preference: ${lead.visit.dateLabel}, ${lead.visit.slot}. We will confirm the appointment within ${CONFIG.visitConfirmHours} hours via ${via}.`)
+    : L(`U ontvangt binnen ${CONFIG.quoteHours} uur een offerte via ${via}.`, `You will receive a quote within ${CONFIG.quoteHours} hours via ${via}.`);
+  document.getElementById('lead-success-files').textContent = nFiles ? L(`Wij hebben ${nFiles} ${nFiles === 1 ? 'bestand' : 'bestanden'} ontvangen.`, `We received ${nFiles} ${nFiles === 1 ? 'file' : 'files'}.`) : '';
+  document.getElementById('wa-confirm').href = waLink(L(`Hallo, ik heb net een offerte aangevraagd (${lead.name}).`, `Hi, I just requested a quote (${lead.name}).`));
+  if (!CONFIG.whatsapp) document.getElementById('wa-confirm').style.display = 'none';
+  document.getElementById('lead-form').classList.add('hidden');
+  const ok = document.getElementById('lead-success-msg'); ok.classList.remove('hidden');
+  ok.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  if (window.lucide) lucide.createIcons();
+}
+async function handleLeadSubmit(e) {
+  e.preventDefault();
+  const err = document.getElementById('form-error'), btn = document.getElementById('submit-btn');
+  const lead = leadData(MODE === 'visit' ? 'Afspraak opname' : 'Offerte met foto\'s');
+  const problem = !lead.name ? L('Vul uw naam in.', 'Please enter your name.')
+    : !validPhone(lead.phone) ? L('Vul een geldig Nederlands telefoonnummer in, bijv. 06 12345678.', 'Please enter a valid Dutch phone number, e.g. 06 12345678.')
+    : lead.pref === 'E-mail' && !/^\S+@\S+\.\S+$/.test(lead.email) ? L('Vul uw e-mailadres in, of kies WhatsApp of telefoon.', 'Please enter your email, or choose WhatsApp or phone.')
+    : MODE === 'visit' && !VISIT.date ? L('Kies een dag voor de afspraak.', 'Choose a day for the visit.')
+    : MODE === 'visit' && !VISIT.slot ? L('Kies een voorkeurstijd.', 'Choose a preferred time.')
+    : MODE === 'visit' && !lead.visit.address ? L('Vul het adres in waar we moeten komen kijken.', 'Please enter the address we should visit.')
+    : MODE !== 'visit' && !UP.files.length && !lead.rooms.length && !lead.notes ? L('Voeg foto\'s, maten of een korte toelichting toe.', 'Please add photos, measurements or a short note.') : '';
+  if (problem) { err.textContent = problem; err.classList.remove('hidden'); return; }
+  err.classList.add('hidden');
+  if (document.getElementById('f-website').value) return;
+  if (!CONFIG.endpoint) { console.warn('CONFIG.endpoint is leeg: aanvraag wordt niet verstuurd (demo).'); pushJob({ source: 'Website (demo)', district: lead.zip || '—', title: `Offerte — ${lead.name}` }); showSuccess(lead, UP.files.length); track('lead_full', { files: UP.files.length, demo: true }); return; }
+  btn.disabled = true; btn.classList.add('opacity-60');
+  UP.sid = newSid();
+  const ids = [], total = UP.files.length;
+  try {
+    for (let i = 0; i < total; i++) {
+      const f = UP.files[i];
+      setProgress(Math.round(i / (total + 1) * 100), L(`Bestand ${i + 1} van ${total} uploaden…`, `Uploading file ${i + 1} of ${total}…`));
+      const blob = f.video ? f.file : await compressImage(f.file);
+      const r = await post({ action: 'upload', sid: UP.sid, name: blob.name || f.file.name, type: blob.type || f.file.type, data: await toB64(blob) });
+      ids.push(r.id);
+    }
+    setProgress(95, L('Aanvraag versturen…', 'Sending request…'));
+    await post({ action: 'submit', sid: UP.sid, website: document.getElementById('f-website').value, lead, files: ids });
+    setProgress(100, '');
+    track('lead_full', { files: total, pref: contactPref });
+    pushJob({ source: 'Website (foto\'s)', district: lead.zip || '—', title: `Offerte — ${lead.name} (${total} bestanden)` });
+    showSuccess(lead, total);
+  } catch (ex) {
+    console.error(ex);
+    err.innerHTML = L(`Versturen is niet gelukt. Controleer uw internetverbinding en probeer opnieuw, of <a class="link" href="${waLink('Hallo, ik wil graag een offerte. Ik stuur mijn foto\'s via WhatsApp.')}" target="_blank" rel="noopener">stuur uw foto's via WhatsApp</a>.`,
+      `Sending failed. Check your connection and try again, or <a class="link" href="${waLink('Hi, I would like a quote. I will send my photos via WhatsApp.')}" target="_blank" rel="noopener">send your photos via WhatsApp</a>.`);
+    err.classList.remove('hidden'); document.getElementById('upload-progress').classList.add('hidden');
+    track('lead_error', { error: String(ex).slice(0, 80) });
+  } finally { btn.disabled = false; btn.classList.remove('opacity-60'); }
+}
+async function handleQuick(e) {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim(), err = document.getElementById('q-error');
+  const msg = !v('q-name') ? L('Vul uw naam in.', 'Please enter your name.') : !validPhone(v('q-phone')) ? L('Vul een geldig Nederlands telefoonnummer in, bijv. 06 12345678.', 'Please enter a valid Dutch phone number, e.g. 06 12345678.') : '';
+  if (msg) { err.textContent = msg; err.classList.remove('hidden'); return; }
+  err.classList.add('hidden');
+  const lead = { type: 'Terugbelverzoek', page: (typeof PAGE_CITY !== 'undefined' ? PAGE_CITY : 'Home'), lang: LANG, name: v('q-name'), phone: v('q-phone'), pref: 'Bellen', jobs: [], rooms: [] };
+  try { if (CONFIG.endpoint) await post({ action: 'submit', sid: newSid(), lead, files: [] }); } catch (ex) { console.error(ex); }
+  pushJob({ source: 'Website (bel mij terug)', district: '—', title: `Bel terug: ${lead.name} (${lead.phone})` });
+  document.getElementById('wa-quick-ok').href = waLink(`${L('Terugbelverzoek', 'Call-back request')}: ${lead.name}, ${lead.phone}\n${L("Hierbij foto's van de ruimte:", 'Photos of the room:')}`);
+  document.getElementById('quick-form').classList.add('hidden');
+  document.getElementById('quick-ok').classList.remove('hidden');
+  document.getElementById('f-name').value = lead.name; document.getElementById('f-phone').value = lead.phone;
+  track('lead_quick');
+}
+/* ---------------- Afspraak op locatie (gratis opname) ---------------- */
+let MODE = 'photos';
+const VISIT = { date: null, slot: null };
+function visitDayList() {
+  const out = [], d = new Date(); d.setHours(12, 0, 0, 0);
+  while (out.length < CONFIG.visitDays) { d.setDate(d.getDate() + 1); if (CONFIG.visitWeekdays.includes(d.getDay())) out.push(new Date(d)); }
+  return out;
+}
+const isoDay = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+function dayLabel(iso) { const [y, m, dd] = iso.split('-').map(Number); return new Date(y, m - 1, dd, 12).toLocaleDateString(LANG === 'en' ? 'en-GB' : 'nl-NL', { weekday: 'long', day: 'numeric', month: 'long' }); }
+function renderVisit() {
+  const loc = LANG === 'en' ? 'en-GB' : 'nl-NL';
+  document.getElementById('visit-days').innerHTML = visitDayList().map(d => { const iso = isoDay(d); return `
+    <button type="button" data-day="${iso}" aria-pressed="${VISIT.date === iso}" class="flex-none w-[68px] py-2.5 rounded-2xl border border-[#2c323c] text-center cursor-pointer">
+      <span class="block text-[11px] uppercase text-slate-500">${d.toLocaleDateString(loc, { weekday: 'short' }).replace('.', '')}</span>
+      <span class="block text-lg font-semibold">${d.getDate()}</span>
+      <span class="block text-[11px] text-slate-500">${d.toLocaleDateString(loc, { month: 'short' }).replace('.', '')}</span>
+    </button>`; }).join('');
+  document.getElementById('visit-slots').innerHTML = CONFIG.visitSlots.map(s => `<button type="button" data-slot="${s}" aria-pressed="${VISIT.slot === s}" class="px-4 py-2 rounded-full border border-[#2c323c] text-sm text-slate-300 cursor-pointer num">${s}</button>`).join('');
+}
+function renderModeText() {
+  document.getElementById('submit-label').textContent = MODE === 'visit' ? L('Afspraak aanvragen', 'Request appointment') : L('Verstuur voor een offerte', 'Send for a quote');
+  document.getElementById('pref-label').textContent = MODE === 'visit' ? L('Bevestiging via', 'Confirm via') : L('Offerte ontvangen via', 'Send the quote via');
+}
+function setMode(m) {
+  MODE = m;
+  document.querySelectorAll('#mode-seg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === m));
+  document.getElementById('mode-photos').classList.toggle('hidden', m === 'visit');
+  document.getElementById('mode-visit').classList.toggle('hidden', m !== 'visit');
+  document.getElementById('form-error').classList.add('hidden');
+  renderModeText();
+  track('form_mode', { mode: m });
+}
+function goVisit(e) { if (e) e.preventDefault(); setMode('visit'); document.getElementById('offerte').scrollIntoView({ behavior: 'smooth' }); }
+function initMode() {
+  document.getElementById('mode-seg').addEventListener('click', e => { const b = e.target.closest('[data-mode]'); if (b) setMode(b.dataset.mode); });
+  document.getElementById('visit-days').addEventListener('click', e => { const b = e.target.closest('[data-day]'); if (!b) return; VISIT.date = b.dataset.day; renderVisit(); });
+  document.getElementById('visit-slots').addEventListener('click', e => { const b = e.target.closest('[data-slot]'); if (!b) return; VISIT.slot = b.dataset.slot; renderVisit(); });
+  renderVisit(); renderModeText();
+  if (location.hash === '#afspraak') goVisit();
+  window.addEventListener('hashchange', () => { if (location.hash === '#afspraak') goVisit(); });
+}
+
+function initUpload() {
+  const input = document.getElementById('f-files'), drop = document.getElementById('drop');
+  input.addEventListener('change', () => { addFiles(input.files); input.value = ''; });
+  ['dragenter', 'dragover'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.add('border-brand-orange'); }));
+  ['dragleave', 'drop'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.remove('border-brand-orange'); }));
+  drop.addEventListener('drop', e => addFiles(e.dataTransfer.files));
+  document.getElementById('file-list').addEventListener('click', e => { const b = e.target.closest('[data-rm]'); if (!b) return; const f = UP.files.splice(+b.dataset.rm, 1)[0]; URL.revokeObjectURL(f.url); renderFiles(); });
+  document.getElementById('add-room').addEventListener('click', () => { UP.rooms.push({}); renderRooms(); const last = document.querySelector('#rooms [data-k="name"]:last-of-type'); const all = document.querySelectorAll('#rooms [data-k="name"]'); all[all.length - 1]?.focus(); });
+  document.getElementById('rooms').addEventListener('input', e => { const t = e.target; if (t.dataset.r === undefined) return; UP.rooms[+t.dataset.r][t.dataset.k] = t.value; roomsTotal(); });
+  document.getElementById('rooms').addEventListener('click', e => { const b = e.target.closest('[data-rr]'); if (!b) return; UP.rooms.splice(+b.dataset.rr, 1); renderRooms(); });
+  document.getElementById('jobs').addEventListener('click', e => { const b = e.target.closest('[data-job]'); if (!b) return; const j = b.dataset.job; UP.jobs.has(j) ? UP.jobs.delete(j) : UP.jobs.add(j); b.setAttribute('aria-pressed', UP.jobs.has(j)); });
+  UP.rooms = [{ name: '' }];
+  renderRooms(); renderJobChips();
+  document.querySelectorAll('.quote-hours').forEach(el => el.textContent = CONFIG.quoteHours);
+  document.querySelectorAll('.max-video').forEach(el => el.textContent = CONFIG.maxVideoMB);
+  initMode();
+}
+function renderUploadLang() { renderVisit(); renderModeText(); renderJobChips(); renderRooms(); renderFiles(); document.querySelectorAll('.quote-hours').forEach(el => el.textContent = CONFIG.quoteHours); document.querySelectorAll('.max-video').forEach(el => el.textContent = CONFIG.maxVideoMB); }
+
+  </script>
+</body>
+</html>

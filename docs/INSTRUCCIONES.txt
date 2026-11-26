@@ -1,0 +1,114 @@
+MAZON & CO NETHERLANDS - WEB AMSTERDAM & ROTTERDAM (v2, con Kleurstudio 3D)
+==========================================================================
+
+1. Extrae el ZIP y abre 'mazon-co-amsterdam/index.html' en Chrome, Safari o Edge.
+   Necesitas internet: Tailwind, los iconos (Lucide) y el motor 3D (Three.js r128) se cargan desde CDN.
+
+2. QUÉ HAY NUEVO
+   - 3D Kleurstudio: una habitación 3D donde el cliente toca la pared del fondo, la pared lateral
+     o los marcos/puertas y elige acabado (látex mate, látex satinado, kalkverf, betonlook,
+     ladrillo pintado, lambrisering) y color (12 colores RAL + color libre).
+   - Luz: Noorderlicht / Zon / Avond, para ver cómo cambia el mismo color.
+   - "Bewaar ontwerp" guarda hasta 4 capturas para comparar; "Gebruik in offerte" copia el diseño al formulario.
+   - Precio orientativo en vivo, con IVA 9% (pintura/estuco en viviendas > 2 años) y 21% (lambrisering = carpintería) separados.
+   - Rotterdam añadido (skyline, mapa de la Randstad, zona de trabajo, filtros del portal).
+   - Botón NL/EN (expats), FAQ, formulario con validación de teléfono holandés y envío por WhatsApp.
+   - El portal de socios (PIN 2026) sigue igual, con Rotterdam añadido.
+
+2b. OPTIMIZACIÓN DE CONVERSIÓN (v3)
+   - Formulario rápido "Bel mij terug" arriba del todo (nombre, teléfono, código postal).
+   - Tabla de precios "vanaf" con IVA incluido (CONFIG.priceList).
+   - Reseñas reales de Werkspot: rellena CONFIG.reviews (url, score, count y frases copiadas
+     literalmente de tu perfil). Si está vacío, la sección no aparece.
+   - Barra fija en móvil: Bellen / WhatsApp / Offerte.
+   - El cliente elige cómo quiere que le contactes (llamada, WhatsApp, email).
+   - Datos estructurados para Google (HousePainter) y eventos para Google Analytics/Meta
+     (lead_quick, lead_full, click_call, click_whatsapp en window.dataLayer).
+
+2c. PÁGINAS POR CIUDAD (v4)
+   - schilder-amsterdam.html y schilder-rotterdam.html: páginas para Google con título,
+     barrios, puntos locales, precios, FAQ (con datos estructurados FAQPage) y formulario rápido.
+   - Súbelas a tu hosting junto a index.html. URL recomendadas:
+       tudominio.nl/schilder-amsterdam  y  tudominio.nl/schilder-rotterdam
+   - Cada página tiene su propio CONFIG (WhatsApp y precios) al final: mantenlo igual que en index.html.
+   - Añade ambas URL en Google Search Console y en tu perfil de Google Bedrijfsprofiel.
+
+2d. PRUEBA DE COLOR CON FOTO (v5) — ahora es la herramienta principal
+   - El cliente hace una foto (en el móvil se abre la cámara) o elige una de la galería.
+   - Toca la pared: se selecciona sola por color. Con "Penseel" añade bordes, con "Gum" quita,
+     y puede deshacer. "Gevoeligheid" ajusta cuánto se extiende al tocar.
+   - El color se aplica conservando sombras y luz. Opción "Kalkverf-look". Deslizador antes/después.
+   - "Stuur foto via WhatsApp": en el móvil abre el menú de compartir con la imagen ya pintada;
+     en ordenador guarda la imagen y abre WhatsApp para adjuntarla.
+   - La foto NO se sube a ningún servidor (bueno para la privacidad/AVG).
+   - (v6) Diseño minimalista: se quitaron la sala 3D, la calculadora, el mapa, servicios,
+     pasos y compromisos de la portada. Quedan: portada con "Bel mij terug", 3 puntos clave,
+     prueba con foto, precios, reseñas (si las rellenas), FAQ y formulario.
+     Opciones avanzadas de la prueba con foto en "Meer opties".
+
+2e. TRES PÁGINAS, MISMO DISEÑO MINIMALISTA (v7)
+   - index.html (general), schilder-amsterdam.html y schilder-rotterdam.html.
+   - Arriba a la derecha hay un selector "Amsterdam | Rotterdam" en todas las páginas;
+     en cada ciudad aparece marcada la actual.
+   - Cada ciudad tiene su título, texto, barrios, 3 puntos locales, FAQ propia y datos para Google.
+   - El portal de socios solo está en index.html.
+   - Cada página lleva su propio CONFIG (WhatsApp, precios, reseñas): cámbialo en las tres.
+
+2f. FORMULARIO DE FOTOS, VÍDEOS Y MEDIDAS → TU GMAIL (v8)
+   - Sustituye a la prueba de color. El cliente sube fotos y vídeos, mete medidas por habitación
+     (la web calcula m² de pared y techo), marca qué hay que hacer y deja sus datos.
+   - Al enviar ve: "U ontvangt binnen 24 uur een offerte via ..." (cambia CONFIG.quoteHours).
+   - Tú recibes un email con todos los datos, las fotos adjuntas y un enlace a una carpeta de
+     Google Drive con todo (también los vídeos). El "Bel mij terug" de arriba también te llega.
+
+   CÓMO ACTIVARLO (10 minutos, gratis, con tu cuenta de Google):
+   1. Abre https://script.google.com con la cuenta de Gmail donde quieres recibir los pedidos.
+   2. "Nuevo proyecto" → borra lo que haya → pega todo el archivo google-apps-script.gs.
+   3. El correo ya está puesto: const TO = 'thsadministracion@gmail.com'. Solo guarda.
+   4. "Implementar" → "Nueva implementación" → tipo "Aplicación web".
+        Ejecutar como: Yo   ·   Quién tiene acceso: Cualquier usuario
+   5. Autoriza los permisos (Drive y Gmail). Google avisará de "app no verificada":
+      pulsa "Configuración avanzada" → "Ir a ... (no seguro)"; es tu propio script.
+   6. Copia la URL de la aplicación web (termina en /exec) y pégala en CONFIG.endpoint
+      en index.html, schilder-amsterdam.html y schilder-rotterdam.html.
+   7. Prueba enviando una solicitud desde tu móvil.
+   Mientras CONFIG.endpoint esté vacío, el formulario funciona en modo demo y NO envía nada.
+   ✅ HECHO (26/11/2026): script publicado en la cuenta thsadministracion@gmail.com y la URL /exec
+      ya está puesta en las tres páginas. Si cambias el script: Implementar → Gestionar
+      implementaciones → editar (lápiz) → Versión: "Nueva versión" → Implementar (la URL no cambia).
+
+   LÍMITES: vídeos hasta 35 MB cada uno (CONFIG.maxVideoMB), máx. 20 archivos.
+   Las fotos se reducen a 2000 px antes de subir. Gmail gratuito: 100 emails/día.
+
+2g. CITA PARA IR A VER EL TRABAJO (v9)
+   - Arriba del formulario: "Foto's sturen" | "Afspraak op locatie".
+   - En "Afspraak" el cliente elige día (próximos 12 días, lunes a sábado), franja horaria y dirección.
+   - Enlaces directos: menú "Afspraak", portada y cualquier enlace a  tuweb.nl/#afspraak
+   - Ajustes en CONFIG: visitDays, visitWeekdays (0=domingo…6=sábado), visitSlots, visitConfirmHours.
+   - Te llega un email "Afspraak aangevraagd …" y, si ADD_TO_CALENDAR = true en el script,
+     una cita amarilla "(Te bevestigen) Opname …" en tu Google Calendar. Confírmasela al cliente
+     por teléfono o WhatsApp y cambia el título/color cuando esté confirmada.
+   - Si ya habías instalado el script antes: pega la versión nueva y haz
+     "Implementar" → "Gestionar implementaciones" → editar → "Nueva versión" (la URL /exec no cambia).
+
+2h. NÚMERO PARA INGLÉS Y ESPAÑOL (v10)
+   - 06 87 84 31 91 aparece en el bloque de contacto como "English · Spanish".
+   - Si la web está en inglés (botón EN), todos los botones de WhatsApp van a ese número.
+   - Se cambia en CONFIG.whatsappIntl ('31687843191') en las tres páginas.
+
+3. ANTES DE PUBLICAR, REVISA Y CAMBIA (están en el código como ejemplo):
+   - Al principio del último <script>, objeto CONFIG:
+       whatsapp  -> tu número real en formato 316XXXXXXXX
+       materials -> tus precios reales por m², m² por día
+       trimRate, minJob -> precio por marco/puerta y precio mínimo
+   - Teléfono 06 84 18 27 92 (NL) y 06 87 84 31 91 (EN/ES), email (ahora thsadministracion@gmail.com), horario, KvK y BTW-id del pie de página
+     y de la factura del portal (IBAN incluido).
+   - FAQ: lo de aparcamiento, anticipo a partir de € 2.500 y los idiomas — déjalo solo si es tu política.
+   - Se quitaron las reseñas inventadas y el "4.9 en Google". Cuando tengas reseñas reales de Google,
+     añádelas; no publiques reseñas inventadas (es ilegal en NL/UE como publicidad engañosa).
+
+4. FORMULARIO: ahora no envía a ningún servidor; muestra confirmación y ofrece WhatsApp.
+   Para recibir emails, conéctalo a Formspree, Netlify Forms o similar.
+
+5. PORTAL DE SOCIOS: es una demo. El PIN está en el código, así que no es seguro.
+   Quítalo de la web pública o protégelo de verdad antes de usarlo con datos de clientes.
