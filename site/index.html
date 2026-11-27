@@ -703,14 +703,14 @@ const CONFIG = {
     brick:  { nl: 'Baksteen geverfd', en: 'Painted brick',   eur: 30,  vat: 9,  perDay: 22, rough: .9 },
     lambris:{ nl: 'Lambrisering',     en: 'Wall panelling',  eur: 120, vat: 21, perDay: 6,  rough: .55 }
   },
-  // Prijslijst op de site: [NL, EN, eenheid NL, eenheid EN, € excl. btw, btw%]
+  // Prijslijst op de site: [NL, EN, eenheid NL, eenheid EN, prijs INCL. btw (null = op aanvraag), btw%]
   priceList: [
-    ['Muren latex, 2 lagen', 'Walls, latex, 2 coats', 'per m²', 'per m²', 22, 9],
-    ['Plafond wit', 'Ceiling, white', 'per m²', 'per m²', 19, 9],
-    ['Kozijn binnen lakken', 'Interior frame, gloss', 'per stuk', 'each', 65, 9],
-    ['Binnendeur lakken (2 zijden)', 'Interior door (both sides)', 'per stuk', 'each', 85, 9],
-    ['Kalkverf of betonlook', 'Limewash or concrete look', 'per m²', 'per m²', 42, 9],
-    ['Houtrot herstellen', 'Wood-rot repair', 'per plek', 'per spot', 95, 21]
+    ['Muren latex, 2 lagen', 'Walls, latex, 2 coats', 'per m²', 'per m²', 17.50, 9],
+    ['Plafond wit', 'Ceiling, white', 'per m²', 'per m²', 12.50, 9],
+    ['Kozijn binnen lakken', 'Interior frame, gloss', 'per stuk', 'each', null, 9],
+    ['Binnendeur lakken (2 zijden)', 'Interior door (both sides)', 'per stuk', 'each', 150, 9],
+    ['Kalkverf of betonlook', 'Limewash or concrete look', 'per m²', 'per m²', 46, 9],
+    ['Houtrot herstellen', 'Wood-rot repair', 'per plek', 'per spot', null, 21]
   ],
   // ECHTE reviews: vul uw Werkspot-profiel in. Leeg = sectie blijft verborgen. Nooit verzinnen.
   reviews: {
@@ -740,6 +740,7 @@ const CONFIG = {
 let LANG = 'nl';
 const L = (nl, en) => LANG === 'en' ? en : nl;
 const eur = n => '€ ' + Math.round(n).toLocaleString('nl-NL');
+const eurP = n => n == null ? L('op aanvraag', 'on request') : '€ ' + Number(n).toLocaleString('nl-NL', Number.isInteger(n) ? {} : { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const waNumber = () => (LANG === 'en' && CONFIG.whatsappIntl) || CONFIG.whatsapp;
 const waLink = t => waNumber() ? `https://wa.me/${waNumber()}?text=${encodeURIComponent(t)}` : '#';
@@ -761,12 +762,12 @@ const FAQ = [
 
 function renderContent() {
   const r0 = CONFIG.priceList[0];
-  document.getElementById('hero-from').textContent = L(`Muren vanaf € ${Math.round(r0[4] * (1 + r0[5] / 100))} per m² incl. btw.`, `Walls from € ${Math.round(r0[4] * (1 + r0[5] / 100))} per m² incl. VAT.`);
+  document.getElementById('hero-from').textContent = L(`Muren vanaf ${eurP(r0[4])} per m² incl. btw.`, `Walls from ${eurP(r0[4])} per m² incl. VAT.`);
   document.getElementById('price-table').innerHTML = CONFIG.priceList.map(r => `
     <tr class="border-b border-[#1f242c]">
       <td class="py-4 text-slate-200">${L(r[0], r[1])}${r[5] === 21 ? ` <span class="text-xs text-slate-500">· ${L('21% btw', '21% VAT')}</span>` : ''}</td>
       <td class="py-4 text-slate-500 whitespace-nowrap px-4">${L(r[2], r[3])}</td>
-      <td class="py-4 text-right text-white num">${eur(r[4] * (1 + r[5] / 100))}</td>
+      <td class="py-4 text-right ${r[4] == null ? 'text-slate-400' : 'text-white'} num">${eurP(r[4])}</td>
     </tr>`).join('');
   document.getElementById('faq-list').innerHTML = FAQ.map(f => `
     <details class="border-b border-[#1f242c]">
