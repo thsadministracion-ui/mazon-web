@@ -2,6 +2,26 @@
 <html lang="nl" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
+  <!-- OpenAI Ads Measurement Pixel (ChatGPT Ads) -->
+  <script>
+    (function (w, d, s, u) {
+      if (w.oaiq) return;
+      var q = function () { q.q.push(arguments); };
+      q.q = []; w.oaiq = q;
+      var js = d.createElement(s); js.async = true; js.src = u;
+      var f = d.getElementsByTagName(s)[0]; f.parentNode.insertBefore(js, f);
+    })(window, document, "script", "https://bzrcdn.openai.com/sdk/oaiq.min.js");
+    oaiq("init", { pixelId: "9hRZa1odrpZjpeZTRrpKwB" });
+    // Koppelt de bestaande track()-events aan ChatGPT Ads conversies.
+    window.oaiTrack = function (ev, data) {
+      try {
+        if (!window.oaiq || (data && data.demo)) return;
+        if (ev === 'lead_full' || ev === 'lead_quick') oaiq("measure", "lead_created", { type: "customer_action" });
+        else if (ev === 'click_call') oaiq("measure", "custom", { type: "custom" }, { custom_event_name: "call_click" });
+        else if (ev === 'click_whatsapp') oaiq("measure", "custom", { type: "custom" }, { custom_event_name: "whatsapp_click" });
+      } catch (e) { }
+    };
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Schilder Amsterdam | Vaste prijs, binnen een week klaar | Mazon &amp; Co</title>
   <meta name="description" content="Schilder in Amsterdam voor binnenschilderwerk, kalkverf, betonlook en houtrotherstel. Vaste prijs, afplakken inbegrepen, binnen een week klaar. 9% btw bij woningen ouder dan 2 jaar." />
@@ -364,7 +384,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 const waNumber = () => (LANG === 'en' && CONFIG.whatsappIntl) || CONFIG.whatsapp;
 const waLink = t => waNumber() ? `https://wa.me/${waNumber()}?text=${encodeURIComponent(t)}` : '#';
 const validPhone = v => /^(\+31|0031|0)[1-9][0-9\s-]{7,11}$/.test(v.trim().replace(/\s+/g, ' '));
-function track(event, data) { try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event, city: 'Amsterdam' }, data || {})); } catch (e) { } }
+function track(event, data) { try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event, city: 'Amsterdam' }, data || {})); } catch (e) { } try { window.oaiTrack && oaiTrack(event, data); } catch (e) { } }
 
 const FAQ = [
  [
