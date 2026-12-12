@@ -104,55 +104,95 @@
   <main id="public-view">
 
     <!-- HERO -->
-    <section class="pt-14 sm:pt-24">
+    <section class="pt-8 sm:pt-20">
       <div class="max-w-5xl mx-auto px-5">
-        <p class="text-sm text-slate-400" data-en="Painter · Amsterdam">Schilder · Amsterdam</p>
-        <h1 class="font-display font-medium text-white text-[2.6rem] sm:text-6xl leading-[1.04] mt-4 max-w-3xl" data-en="Painter in Amsterdam. Fixed price, done within a week.">Schilder in Amsterdam. Vaste prijs, binnen een week klaar.</h1>
-        <div class="mt-6 max-w-2xl space-y-3 text-xl sm:text-2xl leading-snug">
-          <p class="text-slate-200" data-en="We talk to you as clearly as we like to be talked to ourselves.">Wij praten met u zo duidelijk als we zelf aangesproken willen worden.</p>
-          <p class="text-slate-200" data-en="The job is only done when you are smiling at the result. &lt;span class=&quot;text-brand-orange&quot;&gt;Then we are satisfied too.&lt;/span&gt;">Ons werk is pas af als u tevreden glimlacht. <span class="text-brand-orange">Dan zijn wij het ook.</span></p>
-        </div>
-        <p class="text-lg text-slate-400 mt-6 max-w-xl">
-          <span data-en="From a studio in De Pijp to a canal house in the Jordaan: we paint crisply, work dust-free and plan around steep stairs, neighbours and parking.">Van een studio in De Pijp tot een grachtenpand in de Jordaan: wij schilderen strak, werken stofvrij en houden rekening met smalle trappen, buren en parkeren.</span>
-          <span id="hero-from" class="text-slate-200"></span>
-        </p>
+        <p class="text-sm text-slate-400" data-en="Painter · Amsterdam · Free quote">Schilder · Amsterdam · Gratis offerte</p>
+        <h1 class="font-display font-medium text-white text-[2.3rem] sm:text-6xl leading-[1.05] mt-3 max-w-3xl" data-en="Painter in Amsterdam. Your fixed price within 24 hours.">Schilder in Amsterdam. Uw vaste prijs binnen 24 uur.</h1>
+        <p class="text-slate-300 text-lg sm:text-xl mt-4 max-w-2xl leading-snug" data-en="Send a few photos or leave your number. You get one fixed price: what you see is what you pay.">Stuur een paar foto's of laat uw nummer achter. U krijgt één vaste prijs: wat u ziet, is wat u betaalt.</p>
+        <ul class="mt-5 grid sm:grid-cols-2 gap-x-8 gap-y-2.5 text-slate-200 max-w-3xl">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand-orange shrink-0 mt-0.5"></i><span data-en="Masking, covering and clean-up included">Afplakken, afdekken en opruimen inbegrepen</span></li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand-orange shrink-0 mt-0.5"></i><span data-en="Usually done within a week, on a fixed date">Meestal binnen een week klaar, op een vaste datum</span></li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand-orange shrink-0 mt-0.5"></i><span data-en="Fully insured · registered with the KvK">Volledig verzekerd · ingeschreven bij de KvK</span></li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand-orange shrink-0 mt-0.5"></i><span data-en="We speak Dutch, English and Spanish">Wij spreken Nederlands, English en Español</span></li>
+        </ul>
+        <p id="hero-from" class="mt-5 text-white font-semibold"></p>
 
-        <form id="quick-form" novalidate class="mt-10 grid sm:grid-cols-[1fr_1fr_auto] gap-x-6 gap-y-2 items-end max-w-3xl">
+        <p class="mt-7 text-sm text-slate-400" data-en="Leave your number and we call you back within 2 working hours.">Laat uw nummer achter, dan bellen wij u binnen 2 werkuren terug.</p>
+        <form id="quick-form" novalidate class="mt-1 grid sm:grid-cols-[1fr_1fr_auto] gap-x-6 gap-y-2 items-end max-w-3xl">
           <input id="q-name" class="field" autocomplete="name" placeholder="Uw naam" data-en-ph="Your name" aria-label="Naam" />
           <input id="q-phone" class="field" type="tel" autocomplete="tel" placeholder="Telefoon" data-en-ph="Phone" aria-label="Telefoon" />
           <button type="submit" class="btn btn-main mt-4 sm:mt-0"><span data-en="Call me back">Bel mij terug</span><i data-lucide="arrow-right" class="w-4 h-4"></i></button>
         </form>
         <div id="q-error" class="hidden text-sm text-red-400 mt-3"></div>
-        <div id="quick-ok" class="hidden mt-10 max-w-xl">
+        <div id="quick-ok" class="hidden mt-6 max-w-xl">
           <p class="text-white text-lg" data-en="Thank you — we will contact you within 2 working hours.">Bedankt — wij nemen binnen 2 werkuren contact op.</p>
           <a id="wa-quick-ok" href="#" target="_blank" rel="noopener" class="link text-sm mt-2 inline-block" data-en="Send photos of the room via WhatsApp →">Stuur alvast foto's via WhatsApp →</a>
         </div>
+        <div class="mt-4 grid grid-cols-2 sm:flex gap-3 max-w-3xl">
+          <a id="wa-hero" href="#" target="_blank" rel="noopener" class="btn btn-ghost" style="padding:0 14px"><i data-lucide="message-circle" class="w-4 h-4"></i><span data-en="Photos via WhatsApp">Foto's via WhatsApp</span></a>
+          <a id="call-hero" data-call href="tel:+31684182792" class="btn btn-ghost" style="padding:0 14px"><i data-lucide="phone" class="w-4 h-4"></i><span data-en="Call now">Bel direct</span></a>
+        </div>
         <p class="text-sm text-slate-500 mt-5">
           <span data-en="Free and without obligation.">Gratis en vrijblijvend.</span>
-          <a href="#offerte" class="link ml-1" data-en="Send photos for an exact price">Stuur foto's voor een exacte prijs</a> <span class="text-slate-600">·</span> <a href="#afspraak" onclick="goVisit(event)" class="link" data-en="or book a free visit">of plan een gratis afspraak</a>
+          <a href="#offerte" class="link ml-1" data-en="Upload photos for an exact price">Upload foto's voor een exacte prijs</a> <span class="text-slate-600">·</span> <a href="#afspraak" onclick="goVisit(event)" class="link" data-en="or book a free visit">of plan een gratis afspraak</a>
         </p>
         <a id="hero-rating" href="#reviews" class="hidden mt-6 text-sm text-slate-400"></a>
       </div>
-      <svg id="skyline" class="block w-full mt-16 opacity-70" viewBox="0 0 690 300" preserveAspectRatio="xMidYMax slice" style="height:clamp(110px,16vw,190px)" role="img" aria-label="Skyline van Amsterdam"></svg>
+      <svg id="skyline" class="block w-full mt-12 opacity-70" viewBox="0 0 690 300" preserveAspectRatio="xMidYMax slice" style="height:clamp(90px,14vw,170px)" role="img" aria-label="Skyline van Amsterdam"></svg>
     </section>
 
-    <!-- DRIE PUNTEN -->
-    <section class="py-16 sm:py-20">
-      <div class="max-w-5xl mx-auto px-5 grid sm:grid-cols-3 gap-10">
-        <div><div class="text-white font-semibold" data-en="Fixed price up front">Vaste prijs vooraf</div><p class="text-sm text-slate-400 mt-2" data-en="Masking, covering and cleaning up included.">Afplakken, afdekken en opruimen inbegrepen.</p></div>
-        <div><div class="text-white font-semibold" data-en="Within a week">Binnen een week</div><p class="text-sm text-slate-400 mt-2" data-en="Usually done within a week, on a fixed date. Dust-free.">Meestal binnen een week klaar, op een vaste datum. Stofvrij.</p></div>
-        <div><div class="text-white font-semibold" data-en="9% VAT">9% btw</div><p class="text-sm text-slate-400 mt-2" data-en="On painting for homes older than 2 years.">Op schilderwerk bij woningen ouder dan 2 jaar.</p></div>
+    <!-- WERKWIJZE -->
+    <section id="werkwijze" class="py-14 sm:py-20">
+      <div class="max-w-5xl mx-auto px-5">
+        <h2 class="font-display font-medium text-white text-3xl sm:text-5xl leading-tight" data-en="How it works.">Zo werkt het.</h2>
+        <p class="text-slate-400 mt-3 max-w-2xl" data-en="We talk to you as clearly as we like to be talked to ourselves.">Wij praten met u zo duidelijk als we zelf aangesproken willen worden.</p>
+        <ol class="grid sm:grid-cols-3 gap-8 mt-10">
+          <li><div class="font-display text-brand-orange text-4xl num">1</div><div class="text-white font-semibold mt-2" data-en="Send photos or call">Stuur foto's of bel</div><p class="text-sm text-slate-400 mt-2 leading-relaxed" data-en="A few photos per room via WhatsApp or the form. Rather have us come and look? That is free too.">Een paar foto's per ruimte via WhatsApp of het formulier. Liever dat wij komen kijken? Dat is ook gratis.</p></li>
+          <li><div class="font-display text-brand-orange text-4xl num">2</div><div class="text-white font-semibold mt-2" data-en="Your fixed price within 24 hours">Binnen 24 uur uw vaste prijs</div><p class="text-sm text-slate-400 mt-2 leading-relaxed" data-en="Masking, covering and clean-up are included. Parking costs are in the quote up front. Once you approve, the price is fixed.">Afplakken, afdekken en opruimen zitten erin. Parkeerkosten staan vooraf in de offerte. Akkoord? Dan staat de prijs vast.</p></li>
+          <li><div class="font-display text-brand-orange text-4xl num">3</div><div class="text-white font-semibold mt-2" data-en="We paint on a fixed date">Wij schilderen op een vaste datum</div><p class="text-sm text-slate-400 mt-2 leading-relaxed" data-en="Usually done within a week, dust-free. The job is only finished when you are happy with it.">Meestal binnen een week klaar, stofvrij. Het werk is pas af als u tevreden bent.</p></li>
+        </ol>
+        <p class="text-sm text-slate-500 mt-8" data-en="9% VAT on painting for homes older than 2 years.">9% btw op schilderwerk bij woningen ouder dan 2 jaar.</p>
       </div>
     </section>
 
+    <!-- REVIEWS (alleen als CONFIG.reviews is ingevuld) -->
+    <section id="reviews" class="hidden py-16 sm:py-24">
+      <div class="max-w-5xl mx-auto px-5">
+        <a id="rev-card" href="#" target="_blank" rel="noopener" class="block"></a>
+        <div id="rev-quotes" class="grid sm:grid-cols-2 gap-10 mt-10"></div>
+      </div>
+    </section>
 
-    <!-- WIJKEN -->
-    <section id="wijken" class="py-16 sm:py-24">
+    <!-- PRIJZEN -->
+    <section id="prijzen" class="py-16 sm:py-24">
       <div class="max-w-5xl mx-auto px-5 grid md:grid-cols-[1fr_1.4fr] gap-10">
-        <h2 class="font-display font-medium text-white text-3xl sm:text-5xl leading-tight" data-en="Every district in Amsterdam.">Elke wijk in Amsterdam.</h2>
-        <ul><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">Centrum &amp; Jordaan</span><span class="text-slate-500 text-right" data-en="Canal houses, listed buildings, steep stairs">Grachtenpanden, monumenten, smalle trappen</span></li><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">De Pijp</span><span class="text-slate-500 text-right" data-en="Apartments and studios, quick move-in jobs">Appartementen en studio’s, snel verhuisklaar</span></li><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">Oud-Zuid</span><span class="text-slate-500 text-right" data-en="Town houses, high ceilings and mouldings">Herenhuizen, hoge plafonds en ornamenten</span></li><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">Oud-West &amp; Westerpark</span><span class="text-slate-500 text-right" data-en="Walk-up flats and upper apartments">Portiekwoningen en bovenwoningen</span></li><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">Oost</span><span class="text-slate-500 text-right" data-en="1930s homes and newer flats">Jaren-30-woningen en nieuwere appartementen</span></li><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">Noord</span><span class="text-slate-500 text-right" data-en="Lofts, new-builds and dyke houses">Lofts, nieuwbouw en dijkwoningen</span></li><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">Nieuw-West</span><span class="text-slate-500 text-right" data-en="Family homes and apartments">Gezinswoningen en appartementen</span></li><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">Amstelveen &amp; Diemen</span><span class="text-slate-500 text-right" data-en="Just outside the ring too">Ook net buiten de ring</span></li></ul>
+        <div>
+          <h2 class="font-display font-medium text-white text-3xl sm:text-5xl leading-tight" data-en="Clear prices.">Heldere prijzen.</h2>
+          <p class="text-slate-400 mt-4" data-en="Starting prices including VAT. After the free survey you receive one fixed price.">Vanaf-prijzen inclusief btw. Na de gratis opname krijgt u één vaste prijs.</p>
+        </div>
+        <table class="w-full text-sm">
+          <tbody id="price-table"></tbody>
+        </table>
       </div>
-      <div class="max-w-5xl mx-auto px-5 grid sm:grid-cols-3 gap-10 mt-16"><div><div class="text-white font-semibold" data-en="Canal houses &amp; listed buildings">Grachtenpanden &amp; monumenten</div><p class="text-sm text-slate-400 mt-2 leading-relaxed" data-en="Old walls need to breathe. We use breathable paint and limewash suited to historic surfaces, and agree colours with the VvE or municipality where needed.">Oude muren ademen. Wij werken met dampopen verf en kalkverf die bij historische ondergronden passen, en stemmen kleuren af met VvE of gemeente waar nodig.</p></div><div><div class="text-white font-semibold" data-en="Steep stairs, no problem">Smalle trappen, geen probleem</div><p class="text-sm text-slate-400 mt-2 leading-relaxed" data-en="Materials in small packs, floors and handrails covered, everything tidied every evening — even on the fourth floor.">Materiaal in kleine verpakkingen, vloeren en trapleuningen afgedekt, en alles ’s avonds opgeruimd — ook op driehoog achter.</p></div><div><div class="text-white font-semibold" data-en="Parking sorted in advance">Parkeren vooraf geregeld</div><p class="text-sm text-slate-400 mt-2 leading-relaxed" data-en="Parking in Amsterdam is expensive and limited. We arrange it ourselves and include the cost in the quote up front.">Parkeren in Amsterdam is duur en beperkt. Wij regelen het zelf en zetten de kosten vooraf in de offerte.</p></div></div>
+    </section>
+
+    <!-- ZEKERHEID: VERZEKERD & VASTE PRIJS -->
+    <section id="zekerheid" class="py-16 sm:py-20">
+      <div class="max-w-5xl mx-auto px-5 grid md:grid-cols-[1fr_1.4fr] gap-10">
+        <h2 class="font-display font-medium text-white text-3xl sm:text-5xl leading-tight" data-en="Peace of mind.">Zekerheid voor u.</h2>
+        <div class="grid sm:grid-cols-2 gap-10">
+          <div>
+            <i data-lucide="shield-check" class="w-7 h-7 text-brand-orange"></i>
+            <div class="text-white text-lg font-semibold mt-4" data-en="Fully insured">Volledig verzekerd</div>
+            <p class="text-slate-400 mt-2" data-en="We work with liability insurance. If anything unexpected happens, you are covered.">Wij werken met een aansprakelijkheidsverzekering. Gebeurt er onverwacht iets, dan bent u gedekt.</p>
+          </div>
+          <div>
+            <i data-lucide="lock" class="w-7 h-7 text-brand-orange"></i>
+            <div class="text-white text-lg font-semibold mt-4" data-en="Your price will not change">Uw prijs verandert niet</div>
+            <p class="text-slate-400 mt-2" data-en="Once you approve the quote, the price is fixed. What you see is what you pay. Extra work only if you ask for it, and only with your approval up front.">Is de offerte akkoord? Dan staat de prijs vast. Wat u ziet, is wat u betaalt. Extra werk alleen als u erom vraagt, en altijd met uw akkoord vooraf.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- OFFERTE: FOTO'S, VIDEO'S & MATEN -->
@@ -252,44 +292,13 @@
       </div>
     </section>
 
-    <!-- ZEKERHEID: VERZEKERD & VASTE PRIJS -->
-    <section id="zekerheid" class="py-16 sm:py-20">
+    <!-- WIJKEN -->
+    <section id="wijken" class="py-16 sm:py-24">
       <div class="max-w-5xl mx-auto px-5 grid md:grid-cols-[1fr_1.4fr] gap-10">
-        <h2 class="font-display font-medium text-white text-3xl sm:text-5xl leading-tight" data-en="Peace of mind.">Zekerheid voor u.</h2>
-        <div class="grid sm:grid-cols-2 gap-10">
-          <div>
-            <i data-lucide="shield-check" class="w-7 h-7 text-brand-orange"></i>
-            <div class="text-white text-lg font-semibold mt-4" data-en="Fully insured">Volledig verzekerd</div>
-            <p class="text-slate-400 mt-2" data-en="We work with liability insurance. If anything unexpected happens, you are covered.">Wij werken met een aansprakelijkheidsverzekering. Gebeurt er onverwacht iets, dan bent u gedekt.</p>
-          </div>
-          <div>
-            <i data-lucide="lock" class="w-7 h-7 text-brand-orange"></i>
-            <div class="text-white text-lg font-semibold mt-4" data-en="Your price will not change">Uw prijs verandert niet</div>
-            <p class="text-slate-400 mt-2" data-en="Once you approve the quote, the price is fixed. What you see is what you pay. Extra work only if you ask for it, and only with your approval up front.">Is de offerte akkoord? Dan staat de prijs vast. Wat u ziet, is wat u betaalt. Extra werk alleen als u erom vraagt, en altijd met uw akkoord vooraf.</p>
-          </div>
-        </div>
+        <h2 class="font-display font-medium text-white text-3xl sm:text-5xl leading-tight" data-en="Every district in Amsterdam.">Elke wijk in Amsterdam.</h2>
+        <ul><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">Centrum &amp; Jordaan</span><span class="text-slate-500 text-right" data-en="Canal houses, listed buildings, steep stairs">Grachtenpanden, monumenten, smalle trappen</span></li><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">De Pijp</span><span class="text-slate-500 text-right" data-en="Apartments and studios, quick move-in jobs">Appartementen en studio’s, snel verhuisklaar</span></li><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">Oud-Zuid</span><span class="text-slate-500 text-right" data-en="Town houses, high ceilings and mouldings">Herenhuizen, hoge plafonds en ornamenten</span></li><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">Oud-West &amp; Westerpark</span><span class="text-slate-500 text-right" data-en="Walk-up flats and upper apartments">Portiekwoningen en bovenwoningen</span></li><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">Oost</span><span class="text-slate-500 text-right" data-en="1930s homes and newer flats">Jaren-30-woningen en nieuwere appartementen</span></li><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">Noord</span><span class="text-slate-500 text-right" data-en="Lofts, new-builds and dyke houses">Lofts, nieuwbouw en dijkwoningen</span></li><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">Nieuw-West</span><span class="text-slate-500 text-right" data-en="Family homes and apartments">Gezinswoningen en appartementen</span></li><li class="py-4 border-b border-[#1f242c] flex justify-between gap-6"><span class="text-slate-100">Amstelveen &amp; Diemen</span><span class="text-slate-500 text-right" data-en="Just outside the ring too">Ook net buiten de ring</span></li></ul>
       </div>
-    </section>
-
-    <!-- PRIJZEN -->
-    <section id="prijzen" class="py-16 sm:py-24">
-      <div class="max-w-5xl mx-auto px-5 grid md:grid-cols-[1fr_1.4fr] gap-10">
-        <div>
-          <h2 class="font-display font-medium text-white text-3xl sm:text-5xl leading-tight" data-en="Clear prices.">Heldere prijzen.</h2>
-          <p class="text-slate-400 mt-4" data-en="Starting prices including VAT. After the free survey you receive one fixed price.">Vanaf-prijzen inclusief btw. Na de gratis opname krijgt u één vaste prijs.</p>
-        </div>
-        <table class="w-full text-sm">
-          <tbody id="price-table"></tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- REVIEWS (alleen als CONFIG.reviews is ingevuld) -->
-    <section id="reviews" class="hidden py-16 sm:py-24">
-      <div class="max-w-5xl mx-auto px-5">
-        <a id="rev-card" href="#" target="_blank" rel="noopener" class="block"></a>
-        <div id="rev-quotes" class="grid sm:grid-cols-2 gap-10 mt-10"></div>
-      </div>
+      <div class="max-w-5xl mx-auto px-5 grid sm:grid-cols-3 gap-10 mt-16"><div><div class="text-white font-semibold" data-en="Canal houses &amp; listed buildings">Grachtenpanden &amp; monumenten</div><p class="text-sm text-slate-400 mt-2 leading-relaxed" data-en="Old walls need to breathe. We use breathable paint and limewash suited to historic surfaces, and agree colours with the VvE or municipality where needed.">Oude muren ademen. Wij werken met dampopen verf en kalkverf die bij historische ondergronden passen, en stemmen kleuren af met VvE of gemeente waar nodig.</p></div><div><div class="text-white font-semibold" data-en="Steep stairs, no problem">Smalle trappen, geen probleem</div><p class="text-sm text-slate-400 mt-2 leading-relaxed" data-en="Materials in small packs, floors and handrails covered, everything tidied every evening — even on the fourth floor.">Materiaal in kleine verpakkingen, vloeren en trapleuningen afgedekt, en alles ’s avonds opgeruimd — ook op driehoog achter.</p></div><div><div class="text-white font-semibold" data-en="Parking sorted in advance">Parkeren vooraf geregeld</div><p class="text-sm text-slate-400 mt-2 leading-relaxed" data-en="Parking in Amsterdam is expensive and limited. We arrange it ourselves and include the cost in the quote up front.">Parkeren in Amsterdam is duur en beperkt. Wij regelen het zelf en zetten de kosten vooraf in de offerte.</p></div></div>
     </section>
 
     <!-- FAQ -->
@@ -313,9 +322,10 @@
     </footer>
 
     <span id="wa-float" class="hidden"></span>
-    <nav id="mobile-bar" class="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0b0d10]/95 backdrop-blur grid grid-cols-2 gap-2 px-3 pt-2" style="padding-bottom:max(10px,env(safe-area-inset-bottom))" aria-label="Snel contact">
-      <a id="wa-bar" href="#" target="_blank" rel="noopener" class="btn btn-ghost" style="min-height:46px">WhatsApp</a>
-      <a href="#offerte" class="btn btn-main" style="min-height:46px"><span data-en="Quote">Offerte</span></a>
+    <nav id="mobile-bar" class="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0b0d10]/95 backdrop-blur grid grid-cols-3 gap-2 px-3 pt-2" style="padding-bottom:max(10px,env(safe-area-inset-bottom))" aria-label="Snel contact">
+      <a id="call-bar" data-call href="tel:+31684182792" class="btn btn-ghost" style="min-height:46px;padding:0 12px"><span data-en="Call">Bel</span></a>
+      <a id="wa-bar" href="#" target="_blank" rel="noopener" class="btn btn-ghost" style="min-height:46px;padding:0 12px">WhatsApp</a>
+      <a href="#offerte" class="btn btn-main" style="min-height:46px;padding:0 12px"><span data-en="Quote">Offerte</span></a>
     </nav>
   </main>
 
@@ -454,7 +464,8 @@ function renderContent() {
 
 function setupWhatsApp() {
   const base = L('Hallo Mazon & Co, ik wil graag een offerte in Amsterdam. Hierbij foto\'s van de ruimte.', 'Hi Mazon & Co, I would like a quote in Amsterdam. Here are photos of the room.');
-  ['wa-side', 'wa-bar'].forEach(id => { const a = document.getElementById(id); if (!a) return; a.href = waLink(base); if (!CONFIG.whatsapp) a.style.display = 'none'; });
+  document.querySelectorAll('[data-call]').forEach(a => { a.href = 'tel:+' + waNumber(); });
+  ['wa-side', 'wa-bar', 'wa-hero'].forEach(id => { const a = document.getElementById(id); if (!a) return; a.href = waLink(base); if (!CONFIG.whatsapp) a.style.display = 'none'; });
 }
 function pushJob(job) { if (typeof jobsData !== 'undefined') { jobsData.unshift(Object.assign({ id: Date.now(), duration: '—', budget: '—', match: '100%', posted: 'Zojuist', status: 'Nieuw' }, job)); if (typeof renderJobs === 'function') renderJobs(); } }
 
@@ -483,7 +494,10 @@ document.addEventListener('DOMContentLoaded', () => {
   try { initUpload(); } catch (e) { console.error(e); }
   const badgeCheck = () => { if (document.getElementById('nl-badge-frame') || document.querySelector('iframe[src*="netlify"]')) document.body.classList.add('has-badge'); };
   [500, 1500, 4000].forEach(t => setTimeout(badgeCheck, t));
-  let l = 'nl'; try { l = localStorage.getItem('mazon-lang') || 'nl'; } catch (e) { }
+  // Taal: ?lang=en|nl (advertenties) > eerdere keuze > browsertaal (geen Nederlands in de browser = Engels).
+  let l = null; try { const q = new URLSearchParams(location.search).get('lang'); if (q === 'en' || q === 'nl') l = q; } catch (e) { }
+  if (!l) { try { l = localStorage.getItem('mazon-lang'); } catch (e) { } }
+  if (!l) { const langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'nl']).map(x => String(x).toLowerCase()); l = langs.some(x => x.startsWith('nl')) ? 'nl' : 'en'; }
   setLang(l);
   if (typeof renderJobs === 'function') renderJobs();
   if (typeof renderAdminReviews === 'function') renderAdminReviews();
@@ -767,7 +781,7 @@ function renderUploadLang() { renderVisit(); renderModeText(); renderJobChips();
   </script>
   <!-- Cookiebanner: ChatGPT Ads pixel meet alleen na toestemming -->
   <style>body.has-badge #cookie-banner{bottom:72px}</style>
-  <div id="cookie-banner" style="display:none" class="fixed z-50 left-3 right-3 bottom-3 sm:left-auto sm:right-5 sm:bottom-5 sm:max-w-md rounded-2xl border border-[#232832] bg-[#13161b] p-5 text-sm text-slate-300 shadow-2xl" role="dialog" aria-live="polite" aria-label="Cookies">
+  <div id="cookie-banner" style="display:none" class="fixed z-50 left-3 right-3 bottom-3 sm:left-auto sm:right-5 sm:bottom-5 sm:max-w-md rounded-2xl border border-[#232832] bg-[#13161b] p-4 sm:p-5 text-[13px] sm:text-sm text-slate-300 shadow-2xl" role="dialog" aria-live="polite" aria-label="Cookies">
     <p class="font-semibold text-white mb-1">Cookies</p>
     <p data-en="We use a measurement cookie to see which ads bring in requests. No ads are shown on this site and we never sell data. Do you allow this?">We gebruiken een meetcookie om te zien welke advertenties aanvragen opleveren. Op deze site staan geen advertenties en we verkopen nooit gegevens. Gaat u akkoord?</p>
     <div class="mt-4 flex gap-2 justify-end">

@@ -303,9 +303,10 @@
     </footer>
 
     <span id="wa-float" class="hidden"></span>
-    <nav id="mobile-bar" class="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0b0d10]/95 backdrop-blur grid grid-cols-2 gap-2 px-3 pt-2" style="padding-bottom:max(10px,env(safe-area-inset-bottom))" aria-label="Snel contact">
-      <a id="wa-bar" href="#" target="_blank" rel="noopener" class="btn btn-ghost" style="min-height:46px">WhatsApp</a>
-      <a href="#offerte" class="btn btn-main" style="min-height:46px"><span data-en="Quote">Offerte</span></a>
+    <nav id="mobile-bar" class="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-[#0b0d10]/95 backdrop-blur grid grid-cols-3 gap-2 px-3 pt-2" style="padding-bottom:max(10px,env(safe-area-inset-bottom))" aria-label="Snel contact">
+      <a id="call-bar" data-call href="tel:+31684182792" class="btn btn-ghost" style="min-height:46px;padding:0 12px"><span data-en="Call">Bel</span></a>
+      <a id="wa-bar" href="#" target="_blank" rel="noopener" class="btn btn-ghost" style="min-height:46px;padding:0 12px">WhatsApp</a>
+      <a href="#offerte" class="btn btn-main" style="min-height:46px;padding:0 12px"><span data-en="Quote">Offerte</span></a>
     </nav>
   </main>
 
@@ -838,7 +839,8 @@ function renderContent() {
 
 function setupWhatsApp() {
   const base = L('Hallo Mazon & Co, ik wil graag een offerte. Hierbij foto\'s van de ruimte.', 'Hi Mazon & Co, I would like a quote. Here are photos of the room.');
-  ['wa-side', 'wa-bar'].forEach(id => { const a = document.getElementById(id); if (!a) return; a.href = waLink(base); if (!CONFIG.whatsapp) a.style.display = 'none'; });
+  document.querySelectorAll('[data-call]').forEach(a => { a.href = 'tel:+' + waNumber(); });
+  ['wa-side', 'wa-bar', 'wa-hero'].forEach(id => { const a = document.getElementById(id); if (!a) return; a.href = waLink(base); if (!CONFIG.whatsapp) a.style.display = 'none'; });
 }
 function pushJob(job) { if (typeof jobsData !== 'undefined') { jobsData.unshift(Object.assign({ id: Date.now(), duration: '—', budget: '—', match: '100%', posted: 'Zojuist', status: 'Nieuw' }, job)); if (typeof renderJobs === 'function') renderJobs(); } }
 
@@ -867,7 +869,10 @@ document.addEventListener('DOMContentLoaded', () => {
   try { initUpload(); } catch (e) { console.error(e); }
   const badgeCheck = () => { if (document.getElementById('nl-badge-frame') || document.querySelector('iframe[src*="netlify"]')) document.body.classList.add('has-badge'); };
   [500, 1500, 4000].forEach(t => setTimeout(badgeCheck, t));
-  let l = 'nl'; try { l = localStorage.getItem('mazon-lang') || 'nl'; } catch (e) { }
+  // Taal: ?lang=en|nl (advertenties) > eerdere keuze > browsertaal (geen Nederlands in de browser = Engels).
+  let l = null; try { const q = new URLSearchParams(location.search).get('lang'); if (q === 'en' || q === 'nl') l = q; } catch (e) { }
+  if (!l) { try { l = localStorage.getItem('mazon-lang'); } catch (e) { } }
+  if (!l) { const langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'nl']).map(x => String(x).toLowerCase()); l = langs.some(x => x.startsWith('nl')) ? 'nl' : 'en'; }
   setLang(l);
   if (typeof renderJobs === 'function') renderJobs();
   if (typeof renderAdminReviews === 'function') renderAdminReviews();
@@ -1151,7 +1156,7 @@ function renderUploadLang() { renderVisit(); renderModeText(); renderJobChips();
   </script>
   <!-- Cookiebanner: ChatGPT Ads pixel meet alleen na toestemming -->
   <style>body.has-badge #cookie-banner{bottom:72px}</style>
-  <div id="cookie-banner" style="display:none" class="fixed z-50 left-3 right-3 bottom-3 sm:left-auto sm:right-5 sm:bottom-5 sm:max-w-md rounded-2xl border border-[#232832] bg-[#13161b] p-5 text-sm text-slate-300 shadow-2xl" role="dialog" aria-live="polite" aria-label="Cookies">
+  <div id="cookie-banner" style="display:none" class="fixed z-50 left-3 right-3 bottom-3 sm:left-auto sm:right-5 sm:bottom-5 sm:max-w-md rounded-2xl border border-[#232832] bg-[#13161b] p-4 sm:p-5 text-[13px] sm:text-sm text-slate-300 shadow-2xl" role="dialog" aria-live="polite" aria-label="Cookies">
     <p class="font-semibold text-white mb-1">Cookies</p>
     <p data-en="We use a measurement cookie to see which ads bring in requests. No ads are shown on this site and we never sell data. Do you allow this?">We gebruiken een meetcookie om te zien welke advertenties aanvragen opleveren. Op deze site staan geen advertenties en we verkopen nooit gegevens. Gaat u akkoord?</p>
     <div class="mt-4 flex gap-2 justify-end">
