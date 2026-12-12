@@ -138,7 +138,29 @@
         </p>
         <a id="hero-rating" href="#reviews" class="hidden mt-6 text-sm text-slate-400"></a>
       </div>
-      <svg id="skyline" class="block w-full mt-12 opacity-70" viewBox="0 0 690 300" preserveAspectRatio="xMidYMax slice" style="height:clamp(90px,14vw,170px)" role="img" aria-label="Skyline van Amsterdam"></svg>
+    </section>
+
+    <!-- RECENT WERK -->
+    <section id="werk" class="pt-12 sm:pt-16">
+      <div class="max-w-5xl mx-auto px-5">
+        <h2 class="font-display font-medium text-white text-3xl sm:text-5xl leading-tight" data-en="Recent work.">Recent werk.</h2>
+        <p class="text-slate-400 mt-3" data-en="Real photos of our own jobs. No stock photos.">Echte foto's van ons eigen werk. Geen stockfoto's.</p>
+        <figure class="mt-8">
+          <div class="grid grid-cols-2 gap-2 sm:gap-3">
+            <div class="relative"><img src="img/werk/keuken-voor-sm.jpg" srcset="img/werk/keuken-voor-sm.jpg 640w, img/werk/keuken-voor.jpg 1200w" sizes="(min-width: 1024px) 500px, 50vw" alt="Keuken voor het werk" width="640" height="480" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover rounded-xl bg-[#13161b]"><span class="absolute top-2 left-2 text-xs font-semibold bg-black/70 text-white px-2.5 py-1 rounded-full" data-en="Before">Voor</span></div>
+            <div class="relative"><img src="img/werk/keuken-na-sm.jpg" srcset="img/werk/keuken-na-sm.jpg 640w, img/werk/keuken-na.jpg 1200w" sizes="(min-width: 1024px) 500px, 50vw" alt="Dezelfde keuken na het werk" width="640" height="480" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover rounded-xl bg-[#13161b]"><span class="absolute top-2 left-2 text-xs font-semibold bg-[#f97316] text-white px-2.5 py-1 rounded-full" data-en="After">Na</span></div>
+          </div>
+          <figcaption class="text-sm text-slate-400 mt-3" data-en="Kitchen, before and after.">Keuken, voor en na.</figcaption>
+        </figure>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-x-2 gap-y-5 sm:gap-x-3 mt-8">
+        <figure><img src="img/werk/afdekken-sm.jpg" srcset="img/werk/afdekken-sm.jpg 480w, img/werk/afdekken.jpg 900w" sizes="(min-width: 1024px) 340px, 50vw" alt="Schilder aan het werk, vloer afgedekt" width="480" height="640" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover rounded-xl bg-[#13161b]"><figcaption class="text-xs sm:text-sm text-slate-400 mt-2" data-en="Floor covered first">Vloer eerst afgedekt</figcaption></figure>
+        <figure><img src="img/werk/kozijn-afgeplakt-sm.jpg" srcset="img/werk/kozijn-afgeplakt-sm.jpg 480w, img/werk/kozijn-afgeplakt.jpg 900w" sizes="(min-width: 1024px) 340px, 50vw" alt="Kozijn afgeplakt voor het lakken" width="480" height="640" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover rounded-xl bg-[#13161b]"><figcaption class="text-xs sm:text-sm text-slate-400 mt-2" data-en="Window frame neatly masked">Kozijn strak afgeplakt</figcaption></figure>
+        <figure><img src="img/werk/binnendeur-sm.jpg" srcset="img/werk/binnendeur-sm.jpg 480w, img/werk/binnendeur.jpg 900w" sizes="(min-width: 1024px) 340px, 50vw" alt="Gelakte binnendeur met glas-in-lood" width="480" height="640" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover rounded-xl bg-[#13161b]"><figcaption class="text-xs sm:text-sm text-slate-400 mt-2" data-en="Interior door lacquered">Binnendeur gelakt</figcaption></figure>
+        <figure><img src="img/werk/gang-deur-sm.jpg" srcset="img/werk/gang-deur-sm.jpg 480w, img/werk/gang-deur.jpg 900w" sizes="(min-width: 1024px) 340px, 50vw" alt="Geschilderde gang met witte deur" width="480" height="640" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover rounded-xl bg-[#13161b]"><figcaption class="text-xs sm:text-sm text-slate-400 mt-2" data-en="Hallway and door, done">Gang en deur, klaar</figcaption></figure>
+        <figure class="col-span-2 sm:col-span-2"><img src="img/werk/zolderkamer-sm.jpg" srcset="img/werk/zolderkamer-sm.jpg 640w, img/werk/zolderkamer.jpg 1200w" sizes="(min-width: 1024px) 680px, 50vw" alt="Geschilderde zolderkamer" width="640" height="480" loading="lazy" decoding="async" class="w-full aspect-[4/3] sm:aspect-[8/5] object-cover rounded-xl bg-[#13161b]"><figcaption class="text-xs sm:text-sm text-slate-400 mt-2" data-en="Attic room, finished">Zolderkamer, opgeleverd</figcaption></figure>
+        </div>
+        <p class="mt-8"><a href="#offerte" class="btn btn-main"><span data-en="Get your fixed price">Vraag uw vaste prijs aan</span><i data-lucide="arrow-right" class="w-4 h-4"></i></a></p>
+      </div>
     </section>
 
     <!-- WERKWIJZE -->
@@ -505,7 +527,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 function rng(seed) { return () => (seed = (seed * 16807) % 2147483647) / 2147483647; }
 function drawSkyline() {
-  const svg = document.getElementById('skyline');
+  const svg = document.getElementById('skyline'); if (!svg) return;
   const r = rng(7), G = 252;
   let out = `<defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#11141a" stop-opacity="0"/><stop offset="1" stop-color="#1a1410"/></linearGradient>
