@@ -103,32 +103,43 @@
 
   <main id="public-view">
 
-    <!-- HERO -->
-    <section class="pt-8 sm:pt-20">
-      <div class="max-w-5xl mx-auto px-5">
-        <p class="text-sm text-slate-400" data-en="Painter · Amsterdam · Free quote">Schilder · Amsterdam · Gratis offerte</p>
-        <h1 class="font-display font-medium text-white text-[2.3rem] sm:text-6xl leading-[1.05] mt-3 max-w-3xl" data-en="Painter in Amsterdam. Your fixed price within 24 hours.">Schilder in Amsterdam. Uw vaste prijs binnen 24 uur.</h1>
-        <p class="text-slate-300 text-lg sm:text-xl mt-4 max-w-2xl leading-snug" data-en="Send a few photos or leave your number. You get one fixed price: what you see is what you pay.">Stuur een paar foto's of laat uw nummer achter. U krijgt één vaste prijs: wat u ziet, is wat u betaalt.</p>
-        <ul class="mt-5 grid sm:grid-cols-2 gap-x-8 gap-y-2.5 text-slate-200 max-w-3xl">
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand-orange shrink-0 mt-0.5"></i><span data-en="Masking, covering and clean-up included">Afplakken, afdekken en opruimen inbegrepen</span></li>
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand-orange shrink-0 mt-0.5"></i><span data-en="Usually done within a week, on a fixed date">Meestal binnen een week klaar, op een vaste datum</span></li>
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand-orange shrink-0 mt-0.5"></i><span data-en="Fully insured · registered with the KvK">Volledig verzekerd · ingeschreven bij de KvK</span></li>
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-brand-orange shrink-0 mt-0.5"></i><span data-en="We speak Dutch, English and Spanish">Wij spreken Nederlands, English en Español</span></li>
+    <!-- HERO: wat wij doen + hoe het werkt, meteen zichtbaar -->
+    <section class="pt-7 sm:pt-16">
+      <div class="max-w-5xl mx-auto px-5 md:grid md:grid-cols-[1.15fr_1fr] md:gap-12">
+        <div>
+        <p class="text-sm text-slate-400" data-en="Mazon &amp; Co · Painter in Amsterdam">Mazon &amp; Co · Schilder in Amsterdam</p>
+        <h1 class="font-display font-medium text-white text-[2.2rem] sm:text-[3.4rem] leading-[1.05] mt-2" data-en="We paint your home. Fixed price within 24 hours.">Wij schilderen uw woning. Vaste prijs binnen 24 uur.</h1>
+        <ul class="mt-4 flex flex-wrap gap-2 text-sm" aria-label="Wat wij doen">
+          <li class="px-3 py-1.5 rounded-full border border-[#2c323c] text-slate-200" data-en="Walls &amp; ceilings">Muren &amp; plafonds</li>
+          <li class="px-3 py-1.5 rounded-full border border-[#2c323c] text-slate-200" data-en="Window frames &amp; doors">Kozijnen &amp; deuren lakken</li>
+          <li class="px-3 py-1.5 rounded-full border border-[#2c323c] text-slate-200" data-en="Limewash">Kalkverf</li>
+          <li class="px-3 py-1.5 rounded-full border border-[#2c323c] text-slate-200" data-en="Small repairs">Kleine reparaties</li>
         </ul>
-        <p id="hero-from" class="mt-5 text-white font-semibold"></p>
+        <figure class="mt-5 md:hidden"><div class="grid grid-cols-2 md:grid-cols-1 gap-2"><div class="relative"><img src="img/werk/keuken-voor-sm.jpg" srcset="img/werk/keuken-voor-sm.jpg 640w, img/werk/keuken-voor.jpg 1200w" sizes="(min-width: 768px) 440px, 50vw" alt="Keuken voor het werk" width="640" height="480" loading="eager" decoding="async" class="w-full aspect-[4/3] object-cover rounded-xl bg-[#13161b]"><span class="absolute top-2 left-2 text-xs font-semibold bg-black/70 text-white px-2.5 py-1 rounded-full" data-en="Before">Voor</span></div><div class="relative"><img src="img/werk/keuken-na-sm.jpg" srcset="img/werk/keuken-na-sm.jpg 640w, img/werk/keuken-na.jpg 1200w" sizes="(min-width: 768px) 440px, 50vw" alt="Dezelfde keuken na het werk" width="640" height="480" loading="eager" decoding="async" class="w-full aspect-[4/3] object-cover rounded-xl bg-[#13161b]"><span class="absolute top-2 left-2 text-xs font-semibold bg-[#f97316] text-white px-2.5 py-1 rounded-full" data-en="After">Na</span></div></div><figcaption class="text-xs text-slate-500 mt-2" data-en="Our own work: a kitchen, before and after.">Ons eigen werk: een keuken, voor en na.</figcaption></figure>
+        <p class="mt-6 text-xs font-semibold tracking-wider uppercase text-slate-500" data-en="How it works">Zo werkt het</p>
+        <ol class="mt-3 grid gap-3 sm:grid-cols-3 sm:gap-4">
+          <li class="flex gap-3 items-start"><span class="num shrink-0 w-7 h-7 rounded-full bg-[#f97316] text-white text-sm font-semibold flex items-center justify-center">1</span><span><span class="block text-white font-semibold leading-snug" data-en="Send photos">Stuur foto's</span><span class="block text-sm text-slate-400" data-en="Via WhatsApp or the form. Or we come and look, free.">Via WhatsApp of het formulier. Of wij komen gratis kijken.</span></span></li>
+          <li class="flex gap-3 items-start"><span class="num shrink-0 w-7 h-7 rounded-full bg-[#f97316] text-white text-sm font-semibold flex items-center justify-center">2</span><span><span class="block text-white font-semibold leading-snug" data-en="Fixed price within 24 hours">Vaste prijs binnen 24 uur</span><span class="block text-sm text-slate-400" data-en="Everything included. The price won't change.">Alles inbegrepen. De prijs verandert niet.</span></span></li>
+          <li class="flex gap-3 items-start"><span class="num shrink-0 w-7 h-7 rounded-full bg-[#f97316] text-white text-sm font-semibold flex items-center justify-center">3</span><span><span class="block text-white font-semibold leading-snug" data-en="We paint">Wij schilderen</span><span class="block text-sm text-slate-400" data-en="On a fixed date, usually done within a week.">Op een vaste datum, meestal binnen een week klaar.</span></span></li>
+        </ol>
+        <ul class="mt-5 space-y-1.5 text-sm text-slate-300">
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-orange shrink-0 mt-1"></i><span data-en="Masking, covering and clean-up included · fully insured">Afplakken, afdekken en opruimen inbegrepen · volledig verzekerd</span></li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-orange shrink-0 mt-1"></i><span data-en="We speak Dutch, English and Spanish">Wij spreken Nederlands, English en Español</span></li>
+        </ul>
+        <p id="hero-from" class="mt-4 text-white font-semibold"></p>
 
-        <p class="mt-7 text-sm text-slate-400" data-en="Leave your number and we call you back within 2 working hours.">Laat uw nummer achter, dan bellen wij u binnen 2 werkuren terug.</p>
-        <form id="quick-form" novalidate class="mt-1 grid sm:grid-cols-[1fr_1fr_auto] gap-x-6 gap-y-2 items-end max-w-3xl">
+        <p class="mt-6 text-sm text-slate-400" data-en="Leave your number and we call you back within 2 working hours.">Laat uw nummer achter, dan bellen wij u binnen 2 werkuren terug.</p>
+        <form id="quick-form" novalidate class="mt-1 grid sm:grid-cols-[1fr_1fr_auto] gap-x-6 gap-y-2 items-end">
           <input id="q-name" class="field" autocomplete="name" placeholder="Uw naam" data-en-ph="Your name" aria-label="Naam" />
           <input id="q-phone" class="field" type="tel" autocomplete="tel" placeholder="Telefoon" data-en-ph="Phone" aria-label="Telefoon" />
           <button type="submit" class="btn btn-main mt-4 sm:mt-0"><span data-en="Call me back">Bel mij terug</span><i data-lucide="arrow-right" class="w-4 h-4"></i></button>
         </form>
         <div id="q-error" class="hidden text-sm text-red-400 mt-3"></div>
-        <div id="quick-ok" class="hidden mt-6 max-w-xl">
+        <div id="quick-ok" class="hidden mt-6">
           <p class="text-white text-lg" data-en="Thank you — we will contact you within 2 working hours.">Bedankt — wij nemen binnen 2 werkuren contact op.</p>
           <a id="wa-quick-ok" href="#" target="_blank" rel="noopener" class="link text-sm mt-2 inline-block" data-en="Send photos of the room via WhatsApp →">Stuur alvast foto's via WhatsApp →</a>
         </div>
-        <div class="mt-4 grid grid-cols-2 sm:flex gap-3 max-w-3xl">
+        <div class="mt-4 grid grid-cols-2 gap-3">
           <a id="wa-hero" href="#" target="_blank" rel="noopener" class="btn btn-ghost" style="padding:0 14px"><i data-lucide="message-circle" class="w-4 h-4"></i><span data-en="Photos via WhatsApp">Foto's via WhatsApp</span></a>
           <a id="call-hero" data-call href="tel:+31684182792" class="btn btn-ghost" style="padding:0 14px"><i data-lucide="phone" class="w-4 h-4"></i><span data-en="Call now">Bel direct</span></a>
         </div>
@@ -137,22 +148,17 @@
           <a href="#offerte" class="link ml-1" data-en="Upload photos for an exact price">Upload foto's voor een exacte prijs</a> <span class="text-slate-600">·</span> <a href="#afspraak" onclick="goVisit(event)" class="link" data-en="or book a free visit">of plan een gratis afspraak</a>
         </p>
         <a id="hero-rating" href="#reviews" class="hidden mt-6 text-sm text-slate-400"></a>
+        </div>
+        <div class="hidden md:block pt-8"><figure class=""><div class="grid grid-cols-2 md:grid-cols-1 gap-2"><div class="relative"><img src="img/werk/keuken-voor-sm.jpg" srcset="img/werk/keuken-voor-sm.jpg 640w, img/werk/keuken-voor.jpg 1200w" sizes="(min-width: 768px) 440px, 50vw" alt="Keuken voor het werk" width="640" height="480" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover rounded-xl bg-[#13161b]"><span class="absolute top-2 left-2 text-xs font-semibold bg-black/70 text-white px-2.5 py-1 rounded-full" data-en="Before">Voor</span></div><div class="relative"><img src="img/werk/keuken-na-sm.jpg" srcset="img/werk/keuken-na-sm.jpg 640w, img/werk/keuken-na.jpg 1200w" sizes="(min-width: 768px) 440px, 50vw" alt="Dezelfde keuken na het werk" width="640" height="480" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover rounded-xl bg-[#13161b]"><span class="absolute top-2 left-2 text-xs font-semibold bg-[#f97316] text-white px-2.5 py-1 rounded-full" data-en="After">Na</span></div></div><figcaption class="text-xs text-slate-500 mt-2" data-en="Our own work: a kitchen, before and after.">Ons eigen werk: een keuken, voor en na.</figcaption></figure></div>
       </div>
     </section>
 
     <!-- RECENT WERK -->
     <section id="werk" class="pt-12 sm:pt-16">
       <div class="max-w-5xl mx-auto px-5">
-        <h2 class="font-display font-medium text-white text-3xl sm:text-5xl leading-tight" data-en="Recent work.">Recent werk.</h2>
+        <h2 class="font-display font-medium text-white text-3xl sm:text-5xl leading-tight" data-en="More of our work.">Meer van ons werk.</h2>
         <p class="text-slate-400 mt-3" data-en="Real photos of our own jobs. No stock photos.">Echte foto's van ons eigen werk. Geen stockfoto's.</p>
-        <figure class="mt-8">
-          <div class="grid grid-cols-2 gap-2 sm:gap-3">
-            <div class="relative"><img src="img/werk/keuken-voor-sm.jpg" srcset="img/werk/keuken-voor-sm.jpg 640w, img/werk/keuken-voor.jpg 1200w" sizes="(min-width: 1024px) 500px, 50vw" alt="Keuken voor het werk" width="640" height="480" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover rounded-xl bg-[#13161b]"><span class="absolute top-2 left-2 text-xs font-semibold bg-black/70 text-white px-2.5 py-1 rounded-full" data-en="Before">Voor</span></div>
-            <div class="relative"><img src="img/werk/keuken-na-sm.jpg" srcset="img/werk/keuken-na-sm.jpg 640w, img/werk/keuken-na.jpg 1200w" sizes="(min-width: 1024px) 500px, 50vw" alt="Dezelfde keuken na het werk" width="640" height="480" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover rounded-xl bg-[#13161b]"><span class="absolute top-2 left-2 text-xs font-semibold bg-[#f97316] text-white px-2.5 py-1 rounded-full" data-en="After">Na</span></div>
-          </div>
-          <figcaption class="text-sm text-slate-400 mt-3" data-en="Kitchen, before and after.">Keuken, voor en na.</figcaption>
-        </figure>
-        <div class="grid grid-cols-2 sm:grid-cols-3 gap-x-2 gap-y-5 sm:gap-x-3 mt-8">
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-x-2 gap-y-5 sm:gap-x-3 mt-6">
         <figure><img src="img/werk/afdekken-sm.jpg" srcset="img/werk/afdekken-sm.jpg 480w, img/werk/afdekken.jpg 900w" sizes="(min-width: 1024px) 340px, 50vw" alt="Schilder aan het werk, vloer afgedekt" width="480" height="640" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover rounded-xl bg-[#13161b]"><figcaption class="text-xs sm:text-sm text-slate-400 mt-2" data-en="Floor covered first">Vloer eerst afgedekt</figcaption></figure>
         <figure><img src="img/werk/kozijn-afgeplakt-sm.jpg" srcset="img/werk/kozijn-afgeplakt-sm.jpg 480w, img/werk/kozijn-afgeplakt.jpg 900w" sizes="(min-width: 1024px) 340px, 50vw" alt="Kozijn afgeplakt voor het lakken" width="480" height="640" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover rounded-xl bg-[#13161b]"><figcaption class="text-xs sm:text-sm text-slate-400 mt-2" data-en="Window frame neatly masked">Kozijn strak afgeplakt</figcaption></figure>
         <figure><img src="img/werk/binnendeur-sm.jpg" srcset="img/werk/binnendeur-sm.jpg 480w, img/werk/binnendeur.jpg 900w" sizes="(min-width: 1024px) 340px, 50vw" alt="Gelakte binnendeur met glas-in-lood" width="480" height="640" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover rounded-xl bg-[#13161b]"><figcaption class="text-xs sm:text-sm text-slate-400 mt-2" data-en="Interior door lacquered">Binnendeur gelakt</figcaption></figure>
@@ -166,7 +172,7 @@
     <!-- WERKWIJZE -->
     <section id="werkwijze" class="py-14 sm:py-20">
       <div class="max-w-5xl mx-auto px-5">
-        <h2 class="font-display font-medium text-white text-3xl sm:text-5xl leading-tight" data-en="How it works.">Zo werkt het.</h2>
+        <h2 class="font-display font-medium text-white text-3xl sm:text-5xl leading-tight" data-en="What you can expect.">Wat u van ons kunt verwachten.</h2>
         <p class="text-slate-400 mt-3 max-w-2xl" data-en="We talk to you as clearly as we like to be talked to ourselves.">Wij praten met u zo duidelijk als we zelf aangesproken willen worden.</p>
         <ol class="grid sm:grid-cols-3 gap-8 mt-10">
           <li><div class="font-display text-brand-orange text-4xl num">1</div><div class="text-white font-semibold mt-2" data-en="Send photos or call">Stuur foto's of bel</div><p class="text-sm text-slate-400 mt-2 leading-relaxed" data-en="A few photos per room via WhatsApp or the form. Rather have us come and look? That is free too.">Een paar foto's per ruimte via WhatsApp of het formulier. Liever dat wij komen kijken? Dat is ook gratis.</p></li>
