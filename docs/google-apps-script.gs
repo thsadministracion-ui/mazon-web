@@ -7,7 +7,7 @@
  * 3. Implementeren → Nieuwe implementatie → Type: Web-app
  *      Uitvoeren als: Ik      Toegang: Iedereen
  * 4. Geef toestemming (Drive, Gmail en Agenda) en kopieer de Web-app-URL (eindigt op /exec).
- * 5. Plak die URL in CONFIG.endpoint in index.html, schilder-amsterdam.html en schilder-rotterdam.html.
+ * 5. Plak die URL in CONFIG.endpoint in index.html en schilder-amsterdam.html.
  */
 const TO = 'thsadministracion@gmail.com';        // ← hier komen alle aanvragen binnen
 const ROOT = 'Mazon & Co – Offerte-aanvragen';     // map in uw Google Drive

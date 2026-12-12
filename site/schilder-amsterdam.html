@@ -82,7 +82,6 @@
       <a href="index.html" class="font-extrabold tracking-tight text-white text-lg">MAZON <span class="text-brand-orange">&amp;</span> CO</a>
       <div class="flex items-center gap-0.5 text-xs sm:text-sm" aria-label="Kies uw stad">
           <a href="schilder-amsterdam.html" aria-current="page" class="px-2.5 sm:px-3 py-1.5 rounded-full bg-white/10 text-white">Amsterdam</a>
-          <a href="schilder-rotterdam.html" class="px-2.5 sm:px-3 py-1.5 rounded-full text-slate-300 hover:text-white hover:bg-white/5">Rotterdam</a>
         </div>
       <nav id="public-nav" class="hidden lg:flex items-center gap-8 text-sm text-slate-400">
         <a href="#offerte" class="hover:text-white" data-en="Send photos">Foto's sturen</a>
@@ -242,7 +241,7 @@
             <a id="wa-side" href="#" target="_blank" rel="noopener" class="block hover:text-white">WhatsApp</a>
             <a href="mailto:thsadministracion@gmail.com" class="block hover:text-white">thsadministracion@gmail.com</a>
           </div>
-          <p class="text-sm text-slate-500 mt-8"><span data-en="Also working in">Ook actief in</span> <a href="schilder-rotterdam.html" class="link">Rotterdam</a> · <a href="index.html" class="link">Home</a></p>
+          <p class="text-sm text-slate-500 mt-8"><a href="index.html" class="link">Home</a></p>
         </div>
 
         <div>
@@ -343,7 +342,6 @@
         <span>© <span id="year">2026</span> Mazon &amp; Co Netherlands · KvK 89412055 · <button type="button" onclick="setLang(LANG==='en'?'nl':'en')" class="hover:text-slate-300 cursor-pointer">NL / EN</button></span>
         <span class="flex gap-5">
           <a href="schilder-amsterdam.html" class="hover:text-slate-300" data-en="Painter Amsterdam">Schilder Amsterdam</a>
-          <a href="schilder-rotterdam.html" class="hover:text-slate-300" data-en="Painter Rotterdam">Schilder Rotterdam</a>
           <a href="index.html" class="hover:text-slate-300">Home</a>
           <button type="button" onclick="openCookieBanner()" class="hover:text-slate-300 cursor-pointer">Cookies</button>
         </span>
@@ -582,8 +580,7 @@ function drawSkyline() {
   out += `<rect x="800" y="${deck}" width="270" height="6" fill="#dfe6ee"/>`;
   out += `<rect y="${G}" width="1200" height="${300 - G}" fill="url(#water)"/>${wins}
     <path d="M0 ${G + 22} q30 -4 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" stroke="#1d2c38" fill="none"/>`;
-  out += `<text x="20" y="${G + 38}" fill="#64748b" font-size="13" font-weight="600" font-family="Inter">Amsterdam</text>
-    <text x="1180" y="${G + 38}" text-anchor="end" fill="#64748b" font-size="13" font-weight="600" font-family="Inter">Rotterdam</text>`;
+  out += `<text x="20" y="${G + 38}" fill="#64748b" font-size="13" font-weight="600" font-family="Inter">Amsterdam</text>`;
   svg.innerHTML = out;
 }
 

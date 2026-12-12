@@ -13,3 +13,14 @@
   [headers.values]
     Cache-Control = "public, max-age=604800"
     Access-Control-Allow-Origin = "*"
+
+# Rotterdam-pagina verwijderd: oude links gaan naar Amsterdam
+[[redirects]]
+  from = "/schilder-rotterdam.html"
+  to = "/schilder-amsterdam.html"
+  status = 301
+
+[[redirects]]
+  from = "/schilder-rotterdam"
+  to = "/schilder-amsterdam.html"
+  status = 301
